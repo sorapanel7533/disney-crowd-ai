@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-11-29T04:12:38.379289+00:00",
+  "generated_at_utc": "2026-11-29T04:22:52.392954+00:00",
   "parks": {
     "DisneySea": {
       "quality": {
         "summary": {
           "park": "DisneySea",
-          "as_of_utc": "2026-11-29T04:09:18.718996+00:00",
-          "rows": 29822,
-          "verified_rows": 28828,
-          "valid_open_rows": 20929,
-          "open_positive_rows": 18980,
-          "open_zero_rows": 1949,
+          "as_of_utc": "2026-11-29T04:22:12.455373+00:00",
+          "rows": 29855,
+          "verified_rows": 28861,
+          "valid_open_rows": 20955,
+          "open_positive_rows": 19004,
+          "open_zero_rows": 1951,
           "legacy_reference_rows": 994,
           "exclusions": {
-            "closed_or_suspended": 7896,
+            "closed_or_suspended": 7903,
             "unverified_source": 994,
             "stale_at_fetch": 3
           },
@@ -21,8 +21,8 @@
           "legacy_exact_duplicates": 0,
           "days_with_open_observations": 31,
           "eligible_evaluation_days": 0,
-          "latest_observed_utc": "2026-11-29T04:06:11+00:00",
-          "freshness_minutes": 3.1286499333333335,
+          "latest_observed_utc": "2026-11-29T04:21:07+00:00",
+          "freshness_minutes": 1.0909228833333333,
           "denominator": "Assumed 09:00–21:00 JST, 15-minute slots; not verified official hours",
           "ready_rule": "Completed day; each major ride >= 75% of full-day slots and >= 8 hours"
         },
@@ -269,10 +269,10 @@
           },
           {
             "date": "2026-11-29",
-            "expected_slots": 576,
-            "valid_open_slots": 56,
-            "state_slots": 66,
-            "open_coverage": 0.09722222222222222,
+            "expected_slots": 612,
+            "valid_open_slots": 82,
+            "state_slots": 99,
+            "open_coverage": 0.13398692810457516,
             "evaluation_ready": false
           }
         ],
@@ -282,18 +282,18 @@
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 767,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 224
+            "valid_slots": 768,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 225
           },
           {
             "attraction": "Anna and Elsa's Frozen Journey",
             "major": true,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 0,
-            "valid_slots": 719,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 220
+            "valid_slots": 720,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 221
           },
           {
             "attraction": "Aquatopia",
@@ -301,7 +301,7 @@
             "days_with_valid_open": 0,
             "evaluation_ready_days": 0,
             "valid_slots": 0,
-            "expected_elapsed_slots": 1456,
+            "expected_elapsed_slots": 1457,
             "valid_hours": 0
           },
           {
@@ -309,9 +309,9 @@
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 781,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 782,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Big City Vehicles",
@@ -319,7 +319,7 @@
             "days_with_valid_open": 11,
             "evaluation_ready_days": 0,
             "valid_slots": 144,
-            "expected_elapsed_slots": 1456,
+            "expected_elapsed_slots": 1457,
             "valid_hours": 53
           },
           {
@@ -327,36 +327,36 @@
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 780,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 781,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Caravan Carousel",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 781,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 782,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "DisneySea Electric Railway (American Waterfront)",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 775,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 226
+            "valid_slots": 776,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 227
           },
           {
             "attraction": "DisneySea Electric Railway (Port Discovery)",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 775,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 226
+            "valid_slots": 776,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 227
           },
           {
             "attraction": "DisneySea Transit Steamer Line (American Waterfront)",
@@ -364,7 +364,7 @@
             "days_with_valid_open": 30,
             "evaluation_ready_days": 0,
             "valid_slots": 281,
-            "expected_elapsed_slots": 1456,
+            "expected_elapsed_slots": 1457,
             "valid_hours": 115
           },
           {
@@ -373,7 +373,7 @@
             "days_with_valid_open": 30,
             "evaluation_ready_days": 0,
             "valid_slots": 269,
-            "expected_elapsed_slots": 1456,
+            "expected_elapsed_slots": 1457,
             "valid_hours": 115
           },
           {
@@ -382,7 +382,7 @@
             "days_with_valid_open": 0,
             "evaluation_ready_days": 0,
             "valid_slots": 0,
-            "expected_elapsed_slots": 1456,
+            "expected_elapsed_slots": 1457,
             "valid_hours": 0
           },
           {
@@ -390,27 +390,27 @@
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 754,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 224
+            "valid_slots": 755,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 225
           },
           {
             "attraction": "Flounder's Flying Fish Coaster",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 0,
-            "valid_slots": 770,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 226
+            "valid_slots": 771,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 227
           },
           {
             "attraction": "Fortress Explorations",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 781,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 782,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Indiana Jones Adventure: Temple of the Crystal Skull",
@@ -418,7 +418,7 @@
             "days_with_valid_open": 2,
             "evaluation_ready_days": 0,
             "valid_slots": 41,
-            "expected_elapsed_slots": 1456,
+            "expected_elapsed_slots": 1457,
             "valid_hours": 13
           },
           {
@@ -426,27 +426,27 @@
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 778,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 226
+            "valid_slots": 779,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 227
           },
           {
             "attraction": "Journey to the Center of the Earth",
             "major": true,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 778,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 224
+            "valid_slots": 779,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 225
           },
           {
             "attraction": "Jumpin' Jellyfish",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 781,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 782,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Lost River Delta (Miguel: from 1:30 p.m.)",
@@ -454,7 +454,7 @@
             "days_with_valid_open": 4,
             "evaluation_ready_days": 0,
             "valid_slots": 76,
-            "expected_elapsed_slots": 1456,
+            "expected_elapsed_slots": 1457,
             "valid_hours": 24
           },
           {
@@ -463,7 +463,7 @@
             "days_with_valid_open": 4,
             "evaluation_ready_days": 0,
             "valid_slots": 24,
-            "expected_elapsed_slots": 1456,
+            "expected_elapsed_slots": 1457,
             "valid_hours": 7
           },
           {
@@ -472,7 +472,7 @@
             "days_with_valid_open": 0,
             "evaluation_ready_days": 0,
             "valid_slots": 0,
-            "expected_elapsed_slots": 1456,
+            "expected_elapsed_slots": 1457,
             "valid_hours": 0
           },
           {
@@ -480,117 +480,117 @@
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 781,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 782,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Peter Pan's Never Land Adventure",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 753,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 224
+            "valid_slots": 754,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 225
           },
           {
             "attraction": "Raging Spirits",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 771,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 226
+            "valid_slots": 772,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 227
           },
           {
             "attraction": "Rapunzel's Lantern Festival",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 780,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 781,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Scuttle's Scooters",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 780,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 781,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Sindbad's Storybook Voyage",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 774,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 775,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Soaring: Fantastic Flight",
             "major": true,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 776,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 226
+            "valid_slots": 777,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 227
           },
           {
             "attraction": "The Leonardo Challenge",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 0,
-            "valid_slots": 582,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 163
+            "valid_slots": 583,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 164
           },
           {
             "attraction": "The Magic Lamp Theater",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 759,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 224
+            "valid_slots": 760,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 225
           },
           {
             "attraction": "The Whirlpool",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 780,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 781,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Tower of Terror",
             "major": true,
             "days_with_valid_open": 24,
             "evaluation_ready_days": 0,
-            "valid_slots": 595,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 172
+            "valid_slots": 596,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 173
           },
           {
             "attraction": "Toy Story Mania!",
             "major": true,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 781,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 782,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Turtle Talk",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 777,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 778,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Venetian Gondolas",
@@ -598,7 +598,7 @@
             "days_with_valid_open": 30,
             "evaluation_ready_days": 0,
             "valid_slots": 240,
-            "expected_elapsed_slots": 1456,
+            "expected_elapsed_slots": 1457,
             "valid_hours": 105
           }
         ],
@@ -104319,9 +104319,9 @@
             "date": "2026-11-29",
             "attraction": "20,000 Leagues Under the Sea",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -104415,9 +104415,9 @@
             "date": "2026-11-29",
             "attraction": "Anna and Elsa's Frozen Journey",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -104511,9 +104511,9 @@
             "date": "2026-11-29",
             "attraction": "Aquatopia",
             "hour": 13,
-            "expected_slots": 0,
+            "expected_slots": 1,
             "valid_slots": 0,
-            "coverage": null
+            "coverage": 0.0
           },
           {
             "date": "2026-11-29",
@@ -104598,198 +104598,6 @@
           {
             "date": "2026-11-29",
             "attraction": "Ariel's Playground",
-            "hour": 12,
-            "expected_slots": 4,
-            "valid_slots": 2,
-            "coverage": 0.5
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Ariel's Playground",
-            "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Ariel's Playground",
-            "hour": 14,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Ariel's Playground",
-            "hour": 15,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Ariel's Playground",
-            "hour": 16,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Ariel's Playground",
-            "hour": 17,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Ariel's Playground",
-            "hour": 18,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Ariel's Playground",
-            "hour": 19,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Ariel's Playground",
-            "hour": 20,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Big City Vehicles",
-            "hour": 9,
-            "expected_slots": 4,
-            "valid_slots": 0,
-            "coverage": 0.0
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Big City Vehicles",
-            "hour": 10,
-            "expected_slots": 4,
-            "valid_slots": 0,
-            "coverage": 0.0
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Big City Vehicles",
-            "hour": 11,
-            "expected_slots": 4,
-            "valid_slots": 0,
-            "coverage": 0.0
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Big City Vehicles",
-            "hour": 12,
-            "expected_slots": 4,
-            "valid_slots": 0,
-            "coverage": 0.0
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Big City Vehicles",
-            "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Big City Vehicles",
-            "hour": 14,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Big City Vehicles",
-            "hour": 15,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Big City Vehicles",
-            "hour": 16,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Big City Vehicles",
-            "hour": 17,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Big City Vehicles",
-            "hour": 18,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Big City Vehicles",
-            "hour": 19,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Big City Vehicles",
-            "hour": 20,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Blowfish Balloon Race",
-            "hour": 9,
-            "expected_slots": 4,
-            "valid_slots": 0,
-            "coverage": 0.0
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Blowfish Balloon Race",
-            "hour": 10,
-            "expected_slots": 4,
-            "valid_slots": 0,
-            "coverage": 0.0
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Blowfish Balloon Race",
-            "hour": 11,
-            "expected_slots": 4,
-            "valid_slots": 0,
-            "coverage": 0.0
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Blowfish Balloon Race",
             "hour": 12,
             "expected_slots": 4,
             "valid_slots": 2,
@@ -104797,11 +104605,203 @@
           },
           {
             "date": "2026-11-29",
-            "attraction": "Blowfish Balloon Race",
+            "attraction": "Ariel's Playground",
             "hour": 13,
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Ariel's Playground",
+            "hour": 14,
             "expected_slots": 0,
             "valid_slots": 0,
             "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Ariel's Playground",
+            "hour": 15,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Ariel's Playground",
+            "hour": 16,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Ariel's Playground",
+            "hour": 17,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Ariel's Playground",
+            "hour": 18,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Ariel's Playground",
+            "hour": 19,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Ariel's Playground",
+            "hour": 20,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Big City Vehicles",
+            "hour": 9,
+            "expected_slots": 4,
+            "valid_slots": 0,
+            "coverage": 0.0
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Big City Vehicles",
+            "hour": 10,
+            "expected_slots": 4,
+            "valid_slots": 0,
+            "coverage": 0.0
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Big City Vehicles",
+            "hour": 11,
+            "expected_slots": 4,
+            "valid_slots": 0,
+            "coverage": 0.0
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Big City Vehicles",
+            "hour": 12,
+            "expected_slots": 4,
+            "valid_slots": 0,
+            "coverage": 0.0
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Big City Vehicles",
+            "hour": 13,
+            "expected_slots": 1,
+            "valid_slots": 0,
+            "coverage": 0.0
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Big City Vehicles",
+            "hour": 14,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Big City Vehicles",
+            "hour": 15,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Big City Vehicles",
+            "hour": 16,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Big City Vehicles",
+            "hour": 17,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Big City Vehicles",
+            "hour": 18,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Big City Vehicles",
+            "hour": 19,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Big City Vehicles",
+            "hour": 20,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Blowfish Balloon Race",
+            "hour": 9,
+            "expected_slots": 4,
+            "valid_slots": 0,
+            "coverage": 0.0
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Blowfish Balloon Race",
+            "hour": 10,
+            "expected_slots": 4,
+            "valid_slots": 0,
+            "coverage": 0.0
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Blowfish Balloon Race",
+            "hour": 11,
+            "expected_slots": 4,
+            "valid_slots": 0,
+            "coverage": 0.0
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Blowfish Balloon Race",
+            "hour": 12,
+            "expected_slots": 4,
+            "valid_slots": 2,
+            "coverage": 0.5
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Blowfish Balloon Race",
+            "hour": 13,
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -104895,9 +104895,9 @@
             "date": "2026-11-29",
             "attraction": "Caravan Carousel",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -104991,9 +104991,9 @@
             "date": "2026-11-29",
             "attraction": "DisneySea Electric Railway (American Waterfront)",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -105087,9 +105087,9 @@
             "date": "2026-11-29",
             "attraction": "DisneySea Electric Railway (Port Discovery)",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -105183,9 +105183,9 @@
             "date": "2026-11-29",
             "attraction": "DisneySea Transit Steamer Line (American Waterfront)",
             "hour": 13,
-            "expected_slots": 0,
+            "expected_slots": 1,
             "valid_slots": 0,
-            "coverage": null
+            "coverage": 0.0
           },
           {
             "date": "2026-11-29",
@@ -105279,9 +105279,9 @@
             "date": "2026-11-29",
             "attraction": "DisneySea Transit Steamer Line (Lost River Delta)",
             "hour": 13,
-            "expected_slots": 0,
+            "expected_slots": 1,
             "valid_slots": 0,
-            "coverage": null
+            "coverage": 0.0
           },
           {
             "date": "2026-11-29",
@@ -105375,9 +105375,9 @@
             "date": "2026-11-29",
             "attraction": "DisneySea Transit Steamer Line (Mediterranean Harbor)",
             "hour": 13,
-            "expected_slots": 0,
+            "expected_slots": 1,
             "valid_slots": 0,
-            "coverage": null
+            "coverage": 0.0
           },
           {
             "date": "2026-11-29",
@@ -105462,102 +105462,6 @@
           {
             "date": "2026-11-29",
             "attraction": "Fairy Tinker Bell's Busy Buggies",
-            "hour": 12,
-            "expected_slots": 4,
-            "valid_slots": 2,
-            "coverage": 0.5
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Fairy Tinker Bell's Busy Buggies",
-            "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Fairy Tinker Bell's Busy Buggies",
-            "hour": 14,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Fairy Tinker Bell's Busy Buggies",
-            "hour": 15,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Fairy Tinker Bell's Busy Buggies",
-            "hour": 16,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Fairy Tinker Bell's Busy Buggies",
-            "hour": 17,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Fairy Tinker Bell's Busy Buggies",
-            "hour": 18,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Fairy Tinker Bell's Busy Buggies",
-            "hour": 19,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Fairy Tinker Bell's Busy Buggies",
-            "hour": 20,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Flounder's Flying Fish Coaster",
-            "hour": 9,
-            "expected_slots": 4,
-            "valid_slots": 0,
-            "coverage": 0.0
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Flounder's Flying Fish Coaster",
-            "hour": 10,
-            "expected_slots": 4,
-            "valid_slots": 0,
-            "coverage": 0.0
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Flounder's Flying Fish Coaster",
-            "hour": 11,
-            "expected_slots": 4,
-            "valid_slots": 0,
-            "coverage": 0.0
-          },
-          {
-            "date": "2026-11-29",
-            "attraction": "Flounder's Flying Fish Coaster",
             "hour": 12,
             "expected_slots": 4,
             "valid_slots": 2,
@@ -105565,11 +105469,107 @@
           },
           {
             "date": "2026-11-29",
-            "attraction": "Flounder's Flying Fish Coaster",
+            "attraction": "Fairy Tinker Bell's Busy Buggies",
             "hour": 13,
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Fairy Tinker Bell's Busy Buggies",
+            "hour": 14,
             "expected_slots": 0,
             "valid_slots": 0,
             "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Fairy Tinker Bell's Busy Buggies",
+            "hour": 15,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Fairy Tinker Bell's Busy Buggies",
+            "hour": 16,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Fairy Tinker Bell's Busy Buggies",
+            "hour": 17,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Fairy Tinker Bell's Busy Buggies",
+            "hour": 18,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Fairy Tinker Bell's Busy Buggies",
+            "hour": 19,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Fairy Tinker Bell's Busy Buggies",
+            "hour": 20,
+            "expected_slots": 0,
+            "valid_slots": 0,
+            "coverage": null
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Flounder's Flying Fish Coaster",
+            "hour": 9,
+            "expected_slots": 4,
+            "valid_slots": 0,
+            "coverage": 0.0
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Flounder's Flying Fish Coaster",
+            "hour": 10,
+            "expected_slots": 4,
+            "valid_slots": 0,
+            "coverage": 0.0
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Flounder's Flying Fish Coaster",
+            "hour": 11,
+            "expected_slots": 4,
+            "valid_slots": 0,
+            "coverage": 0.0
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Flounder's Flying Fish Coaster",
+            "hour": 12,
+            "expected_slots": 4,
+            "valid_slots": 2,
+            "coverage": 0.5
+          },
+          {
+            "date": "2026-11-29",
+            "attraction": "Flounder's Flying Fish Coaster",
+            "hour": 13,
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -105663,9 +105663,9 @@
             "date": "2026-11-29",
             "attraction": "Fortress Explorations",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -105759,9 +105759,9 @@
             "date": "2026-11-29",
             "attraction": "Indiana Jones Adventure: Temple of the Crystal Skull",
             "hour": 13,
-            "expected_slots": 0,
+            "expected_slots": 1,
             "valid_slots": 0,
-            "coverage": null
+            "coverage": 0.0
           },
           {
             "date": "2026-11-29",
@@ -105855,9 +105855,9 @@
             "date": "2026-11-29",
             "attraction": "Jasmine's Flying Carpets",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -105951,9 +105951,9 @@
             "date": "2026-11-29",
             "attraction": "Journey to the Center of the Earth",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -106047,9 +106047,9 @@
             "date": "2026-11-29",
             "attraction": "Jumpin' Jellyfish",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -106143,9 +106143,9 @@
             "date": "2026-11-29",
             "attraction": "Lost River Delta (Miguel: from 1:30 p.m.)",
             "hour": 13,
-            "expected_slots": 0,
+            "expected_slots": 1,
             "valid_slots": 0,
-            "coverage": null
+            "coverage": 0.0
           },
           {
             "date": "2026-11-29",
@@ -106239,9 +106239,9 @@
             "date": "2026-11-29",
             "attraction": "Lost River Delta (Miguel: until 1:00 p.m.)",
             "hour": 13,
-            "expected_slots": 0,
+            "expected_slots": 1,
             "valid_slots": 0,
-            "coverage": null
+            "coverage": 0.0
           },
           {
             "date": "2026-11-29",
@@ -106335,9 +106335,9 @@
             "date": "2026-11-29",
             "attraction": "Mermaid Lagoon Theater",
             "hour": 13,
-            "expected_slots": 0,
+            "expected_slots": 1,
             "valid_slots": 0,
-            "coverage": null
+            "coverage": 0.0
           },
           {
             "date": "2026-11-29",
@@ -106431,9 +106431,9 @@
             "date": "2026-11-29",
             "attraction": "Nemo & Friends SeaRider",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -106527,9 +106527,9 @@
             "date": "2026-11-29",
             "attraction": "Peter Pan's Never Land Adventure",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -106623,9 +106623,9 @@
             "date": "2026-11-29",
             "attraction": "Raging Spirits",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -106719,9 +106719,9 @@
             "date": "2026-11-29",
             "attraction": "Rapunzel's Lantern Festival",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -106815,9 +106815,9 @@
             "date": "2026-11-29",
             "attraction": "Scuttle's Scooters",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -106911,9 +106911,9 @@
             "date": "2026-11-29",
             "attraction": "Sindbad's Storybook Voyage",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -107007,9 +107007,9 @@
             "date": "2026-11-29",
             "attraction": "Soaring: Fantastic Flight",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -107103,9 +107103,9 @@
             "date": "2026-11-29",
             "attraction": "The Leonardo Challenge",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -107199,9 +107199,9 @@
             "date": "2026-11-29",
             "attraction": "The Magic Lamp Theater",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -107295,9 +107295,9 @@
             "date": "2026-11-29",
             "attraction": "The Whirlpool",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -107391,9 +107391,9 @@
             "date": "2026-11-29",
             "attraction": "Tower of Terror",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -107487,9 +107487,9 @@
             "date": "2026-11-29",
             "attraction": "Toy Story Mania!",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -107583,9 +107583,9 @@
             "date": "2026-11-29",
             "attraction": "Turtle Talk",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -107679,9 +107679,9 @@
             "date": "2026-11-29",
             "attraction": "Venetian Gondolas",
             "hour": 13,
-            "expected_slots": 0,
+            "expected_slots": 1,
             "valid_slots": 0,
-            "coverage": null
+            "coverage": 0.0
           },
           {
             "date": "2026-11-29",
@@ -123946,14 +123946,14 @@
             "date": "2026-11-29",
             "attraction": "20,000 Leagues Under the Sea",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -123961,14 +123961,14 @@
             "date": "2026-11-29",
             "attraction": "Anna and Elsa's Frozen Journey",
             "major": true,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -123976,7 +123976,7 @@
             "date": "2026-11-29",
             "attraction": "Aquatopia",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
             "observed_state_slots": 0,
             "valid_open_slots": 0,
@@ -123991,14 +123991,14 @@
             "date": "2026-11-29",
             "attraction": "Ariel's Playground",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124006,13 +124006,13 @@
             "date": "2026-11-29",
             "attraction": "Big City Vehicles",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
+            "observed_state_slots": 3,
             "valid_open_slots": 0,
             "elapsed_open_coverage": 0.0,
             "full_day_open_coverage": 0.0,
-            "missing_state_rate": 0.875,
+            "missing_state_rate": 0.8235294117647058,
             "valid_hours": 0,
             "evaluation_ready": false
           },
@@ -124021,14 +124021,14 @@
             "date": "2026-11-29",
             "attraction": "Blowfish Balloon Race",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124036,14 +124036,14 @@
             "date": "2026-11-29",
             "attraction": "Caravan Carousel",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124051,14 +124051,14 @@
             "date": "2026-11-29",
             "attraction": "DisneySea Electric Railway (American Waterfront)",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124066,14 +124066,14 @@
             "date": "2026-11-29",
             "attraction": "DisneySea Electric Railway (Port Discovery)",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124081,13 +124081,13 @@
             "date": "2026-11-29",
             "attraction": "DisneySea Transit Steamer Line (American Waterfront)",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
+            "observed_state_slots": 3,
             "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
+            "elapsed_open_coverage": 0.11764705882352941,
             "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
+            "missing_state_rate": 0.8235294117647058,
             "valid_hours": 1,
             "evaluation_ready": false
           },
@@ -124096,13 +124096,13 @@
             "date": "2026-11-29",
             "attraction": "DisneySea Transit Steamer Line (Lost River Delta)",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
+            "observed_state_slots": 3,
             "valid_open_slots": 1,
-            "elapsed_open_coverage": 0.0625,
+            "elapsed_open_coverage": 0.058823529411764705,
             "full_day_open_coverage": 0.020833333333333332,
-            "missing_state_rate": 0.875,
+            "missing_state_rate": 0.8235294117647058,
             "valid_hours": 1,
             "evaluation_ready": false
           },
@@ -124111,13 +124111,13 @@
             "date": "2026-11-29",
             "attraction": "DisneySea Transit Steamer Line (Mediterranean Harbor)",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
+            "observed_state_slots": 3,
             "valid_open_slots": 0,
             "elapsed_open_coverage": 0.0,
             "full_day_open_coverage": 0.0,
-            "missing_state_rate": 0.875,
+            "missing_state_rate": 0.8235294117647058,
             "valid_hours": 0,
             "evaluation_ready": false
           },
@@ -124126,14 +124126,14 @@
             "date": "2026-11-29",
             "attraction": "Fairy Tinker Bell's Busy Buggies",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124141,14 +124141,14 @@
             "date": "2026-11-29",
             "attraction": "Flounder's Flying Fish Coaster",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124156,14 +124156,14 @@
             "date": "2026-11-29",
             "attraction": "Fortress Explorations",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124171,13 +124171,13 @@
             "date": "2026-11-29",
             "attraction": "Indiana Jones Adventure: Temple of the Crystal Skull",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
+            "observed_state_slots": 3,
             "valid_open_slots": 0,
             "elapsed_open_coverage": 0.0,
             "full_day_open_coverage": 0.0,
-            "missing_state_rate": 0.875,
+            "missing_state_rate": 0.8235294117647058,
             "valid_hours": 0,
             "evaluation_ready": false
           },
@@ -124186,14 +124186,14 @@
             "date": "2026-11-29",
             "attraction": "Jasmine's Flying Carpets",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124201,14 +124201,14 @@
             "date": "2026-11-29",
             "attraction": "Journey to the Center of the Earth",
             "major": true,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124216,14 +124216,14 @@
             "date": "2026-11-29",
             "attraction": "Jumpin' Jellyfish",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124231,7 +124231,7 @@
             "date": "2026-11-29",
             "attraction": "Lost River Delta (Miguel: from 1:30 p.m.)",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
             "observed_state_slots": 0,
             "valid_open_slots": 0,
@@ -124246,7 +124246,7 @@
             "date": "2026-11-29",
             "attraction": "Lost River Delta (Miguel: until 1:00 p.m.)",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
             "observed_state_slots": 0,
             "valid_open_slots": 0,
@@ -124261,13 +124261,13 @@
             "date": "2026-11-29",
             "attraction": "Mermaid Lagoon Theater",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
+            "observed_state_slots": 3,
             "valid_open_slots": 0,
             "elapsed_open_coverage": 0.0,
             "full_day_open_coverage": 0.0,
-            "missing_state_rate": 0.875,
+            "missing_state_rate": 0.8235294117647058,
             "valid_hours": 0,
             "evaluation_ready": false
           },
@@ -124276,14 +124276,14 @@
             "date": "2026-11-29",
             "attraction": "Nemo & Friends SeaRider",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124291,14 +124291,14 @@
             "date": "2026-11-29",
             "attraction": "Peter Pan's Never Land Adventure",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124306,14 +124306,14 @@
             "date": "2026-11-29",
             "attraction": "Raging Spirits",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124321,14 +124321,14 @@
             "date": "2026-11-29",
             "attraction": "Rapunzel's Lantern Festival",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124336,14 +124336,14 @@
             "date": "2026-11-29",
             "attraction": "Scuttle's Scooters",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124351,14 +124351,14 @@
             "date": "2026-11-29",
             "attraction": "Sindbad's Storybook Voyage",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124366,14 +124366,14 @@
             "date": "2026-11-29",
             "attraction": "Soaring: Fantastic Flight",
             "major": true,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124381,14 +124381,14 @@
             "date": "2026-11-29",
             "attraction": "The Leonardo Challenge",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124396,14 +124396,14 @@
             "date": "2026-11-29",
             "attraction": "The Magic Lamp Theater",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124411,14 +124411,14 @@
             "date": "2026-11-29",
             "attraction": "The Whirlpool",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124426,14 +124426,14 @@
             "date": "2026-11-29",
             "attraction": "Tower of Terror",
             "major": true,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124441,14 +124441,14 @@
             "date": "2026-11-29",
             "attraction": "Toy Story Mania!",
             "major": true,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124456,14 +124456,14 @@
             "date": "2026-11-29",
             "attraction": "Turtle Talk",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -124471,13 +124471,13 @@
             "date": "2026-11-29",
             "attraction": "Venetian Gondolas",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
+            "observed_state_slots": 3,
             "valid_open_slots": 1,
-            "elapsed_open_coverage": 0.0625,
+            "elapsed_open_coverage": 0.058823529411764705,
             "full_day_open_coverage": 0.020833333333333332,
-            "missing_state_rate": 0.875,
+            "missing_state_rate": 0.8235294117647058,
             "valid_hours": 1,
             "evaluation_ready": false
           }
@@ -129372,7 +129372,7 @@
           "target_date": "2026-11-29",
           "source_age_minutes": null,
           "status": "success",
-          "age_minutes": 26.6,
+          "age_minutes": 39.5,
           "stale": false,
           "last_success_utc": "2026-11-29T03:42:52+00:00",
           "attempts": 31,
@@ -129392,7 +129392,7 @@
           "target_date": "2026-11-29",
           "source_age_minutes": null,
           "status": "success",
-          "age_minutes": 27.3,
+          "age_minutes": 40.2,
           "stale": false,
           "last_success_utc": "2026-11-29T03:42:11+00:00",
           "attempts": 31,
@@ -129412,7 +129412,7 @@
           "target_date": "2026-11-29",
           "source_age_minutes": null,
           "status": "estimated",
-          "age_minutes": 27.3,
+          "age_minutes": 40.2,
           "stale": false,
           "last_success_utc": null,
           "attempts": 31,
@@ -129432,7 +129432,7 @@
           "target_date": "2026-11-29",
           "source_age_minutes": null,
           "status": "failed",
-          "age_minutes": 26.6,
+          "age_minutes": 39.5,
           "stale": false,
           "last_success_utc": null,
           "attempts": 36,
@@ -129450,9 +129450,9 @@
           "latest_attempt_utc": "2026-11-29T03:42:52.497954+00:00",
           "source_observed_utc": "2026-11-29T03:42:25+00:00",
           "target_date": "2026-11-29",
-          "source_age_minutes": 27.1,
+          "source_age_minutes": 40.0,
           "status": "empty",
-          "age_minutes": 26.6,
+          "age_minutes": 39.5,
           "stale": false,
           "last_success_utc": null,
           "attempts": 71,
@@ -129467,19 +129467,19 @@
         {
           "park": "DisneySea",
           "source": "weather",
-          "latest_attempt_utc": "2026-11-29T04:07:00.921188+00:00",
-          "source_observed_utc": "2026-11-29T04:00:00+00:00",
+          "latest_attempt_utc": "2026-11-29T04:22:00.958978+00:00",
+          "source_observed_utc": "2026-11-29T04:15:00+00:00",
           "target_date": "2026-11-29",
-          "source_age_minutes": 9.5,
+          "source_age_minutes": 7.4,
           "status": "success",
-          "age_minutes": 2.5,
+          "age_minutes": 0.4,
           "stale": false,
-          "last_success_utc": "2026-11-29T04:07:00.921188+00:00",
-          "attempts": 863,
+          "last_success_utc": "2026-11-29T04:22:00.958978+00:00",
+          "attempts": 864,
           "failed_attempts": 26,
-          "failure_rate": 0.030127462340672075,
+          "failure_rate": 0.03009259259259259,
           "estimated_attempts": 0,
-          "unavailable_or_estimated_rate": 0.030127462340672075,
+          "unavailable_or_estimated_rate": 0.03009259259259259,
           "url": "https://api.open-meteo.com/v1/forecast",
           "message": "晴れ",
           "sample_note": "Observed attempts only; daily caching can suppress attempts"
@@ -129490,23 +129490,23 @@
       "quality": {
         "summary": {
           "park": "Disneyland",
-          "as_of_utc": "2026-11-29T04:12:24.354272+00:00",
-          "rows": 32155,
-          "verified_rows": 31931,
-          "valid_open_rows": 24745,
-          "open_positive_rows": 23037,
-          "open_zero_rows": 1708,
+          "as_of_utc": "2026-11-29T04:22:38.301203+00:00",
+          "rows": 32192,
+          "verified_rows": 31968,
+          "valid_open_rows": 24779,
+          "open_positive_rows": 23069,
+          "open_zero_rows": 1710,
           "legacy_reference_rows": 224,
           "exclusions": {
-            "closed_or_suspended": 7186,
+            "closed_or_suspended": 7189,
             "unverified_source": 224
           },
           "semantic_duplicates": 0,
           "legacy_exact_duplicates": 0,
           "days_with_open_observations": 31,
           "eligible_evaluation_days": 1,
-          "latest_observed_utc": "2026-11-29T04:06:11+00:00",
-          "freshness_minutes": 6.2225712,
+          "latest_observed_utc": "2026-11-29T04:20:55+00:00",
+          "freshness_minutes": 1.7216867166666667,
           "denominator": "Assumed 09:00–21:00 JST, 15-minute slots; not verified official hours",
           "ready_rule": "Completed day; each major ride >= 75% of full-day slots and >= 8 hours"
         },
@@ -129753,10 +129753,10 @@
           },
           {
             "date": "2026-11-29",
-            "expected_slots": 592,
-            "valid_open_slots": 66,
-            "state_slots": 74,
-            "open_coverage": 0.11148648648648649,
+            "expected_slots": 629,
+            "valid_open_slots": 99,
+            "state_slots": 111,
+            "open_coverage": 0.1573926868044515,
             "evaluation_ready": false
           }
         ],
@@ -129766,45 +129766,45 @@
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 778,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 779,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Beaver Brothers Explorer Canoes",
             "major": false,
             "days_with_valid_open": 30,
             "evaluation_ready_days": 0,
-            "valid_slots": 367,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 114
+            "valid_slots": 368,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 115
           },
           {
             "attraction": "Big Thunder Mountain",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 764,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 222
+            "valid_slots": 765,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 223
           },
           {
             "attraction": "Castle Carrousel",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 778,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 226
+            "valid_slots": 779,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 227
           },
           {
             "attraction": "Chip 'n Dale's Treehouse",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 781,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 782,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Cinderella's Fairy Tale Hall",
@@ -129812,7 +129812,7 @@
             "days_with_valid_open": 0,
             "evaluation_ready_days": 0,
             "valid_slots": 0,
-            "expected_elapsed_slots": 1456,
+            "expected_elapsed_slots": 1457,
             "valid_hours": 0
           },
           {
@@ -129820,108 +129820,108 @@
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 0,
-            "valid_slots": 704,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 206
+            "valid_slots": 705,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 207
           },
           {
             "attraction": "Donald's Boat",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 781,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 782,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Dumbo The Flying Elephant",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 769,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 226
+            "valid_slots": 770,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 227
           },
           {
             "attraction": "Enchanted Tale of Beauty and the Beast",
             "major": true,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 774,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 226
+            "valid_slots": 775,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 227
           },
           {
             "attraction": "Gadget's Go Coaster",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 772,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 773,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Goofy's Paint 'n' Play House",
             "major": false,
             "days_with_valid_open": 30,
             "evaluation_ready_days": 0,
-            "valid_slots": 713,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 205
+            "valid_slots": 714,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 206
           },
           {
             "attraction": "Haunted Mansion",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 779,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 780,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Jungle Cruise: Wildlife Expeditions",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 781,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 782,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Mark Twain Riverboat",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 0,
-            "valid_slots": 685,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 204
+            "valid_slots": 686,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 205
           },
           {
             "attraction": "Mickey's PhilharMagic",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 776,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 777,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Minnie's House",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 779,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 780,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Monsters, Inc. Ride & Go Seek!",
             "major": true,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 751,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 224
+            "valid_slots": 752,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 225
           },
           {
             "attraction": "Omnibus",
@@ -129929,7 +129929,7 @@
             "days_with_valid_open": 30,
             "evaluation_ready_days": 0,
             "valid_slots": 231,
-            "expected_elapsed_slots": 1456,
+            "expected_elapsed_slots": 1457,
             "valid_hours": 95
           },
           {
@@ -129937,81 +129937,81 @@
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 781,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 782,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Peter Pan's Flight",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 771,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 226
+            "valid_slots": 772,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 227
           },
           {
             "attraction": "Pinocchio's Daring Journey",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 772,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 773,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Pirates of the Caribbean",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 775,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 776,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Pooh's Hunny Hunt",
             "major": true,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 756,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 222
+            "valid_slots": 757,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 223
           },
           {
             "attraction": "Roger Rabbit's Car Toon Spin",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 779,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 780,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Snow White's Adventures",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 769,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 226
+            "valid_slots": 770,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 227
           },
           {
             "attraction": "Splash Mountain",
             "major": true,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 750,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 222
+            "valid_slots": 751,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 223
           },
           {
             "attraction": "Star Tours: The Adventures Continue",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 780,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 781,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Stitch Encounter",
@@ -130019,7 +130019,7 @@
             "days_with_valid_open": 3,
             "evaluation_ready_days": 0,
             "valid_slots": 59,
-            "expected_elapsed_slots": 1456,
+            "expected_elapsed_slots": 1457,
             "valid_hours": 18
           },
           {
@@ -130028,7 +130028,7 @@
             "days_with_valid_open": 0,
             "evaluation_ready_days": 0,
             "valid_slots": 0,
-            "expected_elapsed_slots": 1456,
+            "expected_elapsed_slots": 1457,
             "valid_hours": 0
           },
           {
@@ -130036,63 +130036,63 @@
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 0,
-            "valid_slots": 716,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 208
+            "valid_slots": 717,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 209
           },
           {
             "attraction": "The Happy Ride with Baymax",
             "major": true,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 781,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 782,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Tom Sawyer Island Rafts",
             "major": false,
             "days_with_valid_open": 30,
             "evaluation_ready_days": 0,
-            "valid_slots": 380,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 115
+            "valid_slots": 381,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 116
           },
           {
             "attraction": "Toon Park",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 781,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 782,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "Western River Railroad",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 0,
-            "valid_slots": 678,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 204
+            "valid_slots": 679,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 205
           },
           {
             "attraction": "Westernland Shootin' Gallery",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 781,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 782,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           },
           {
             "attraction": "“it's a small world”",
             "major": false,
             "days_with_valid_open": 31,
             "evaluation_ready_days": 1,
-            "valid_slots": 780,
-            "expected_elapsed_slots": 1456,
-            "valid_hours": 227
+            "valid_slots": 781,
+            "expected_elapsed_slots": 1457,
+            "valid_hours": 228
           }
         ],
         "hourly": [
@@ -236692,9 +236692,9 @@
             "date": "2026-11-29",
             "attraction": "Alice's Tea Party",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -236788,9 +236788,9 @@
             "date": "2026-11-29",
             "attraction": "Beaver Brothers Explorer Canoes",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -236884,9 +236884,9 @@
             "date": "2026-11-29",
             "attraction": "Big Thunder Mountain",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -236980,9 +236980,9 @@
             "date": "2026-11-29",
             "attraction": "Castle Carrousel",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -237076,9 +237076,9 @@
             "date": "2026-11-29",
             "attraction": "Chip 'n Dale's Treehouse",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -237172,9 +237172,9 @@
             "date": "2026-11-29",
             "attraction": "Cinderella's Fairy Tale Hall",
             "hour": 13,
-            "expected_slots": 0,
+            "expected_slots": 1,
             "valid_slots": 0,
-            "coverage": null
+            "coverage": 0.0
           },
           {
             "date": "2026-11-29",
@@ -237268,9 +237268,9 @@
             "date": "2026-11-29",
             "attraction": "Country Bear Theater",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -237364,9 +237364,9 @@
             "date": "2026-11-29",
             "attraction": "Donald's Boat",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -237460,9 +237460,9 @@
             "date": "2026-11-29",
             "attraction": "Dumbo The Flying Elephant",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -237556,9 +237556,9 @@
             "date": "2026-11-29",
             "attraction": "Enchanted Tale of Beauty and the Beast",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -237652,9 +237652,9 @@
             "date": "2026-11-29",
             "attraction": "Gadget's Go Coaster",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -237748,9 +237748,9 @@
             "date": "2026-11-29",
             "attraction": "Goofy's Paint 'n' Play House",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -237844,9 +237844,9 @@
             "date": "2026-11-29",
             "attraction": "Haunted Mansion",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -237940,9 +237940,9 @@
             "date": "2026-11-29",
             "attraction": "Jungle Cruise: Wildlife Expeditions",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -238036,9 +238036,9 @@
             "date": "2026-11-29",
             "attraction": "Mark Twain Riverboat",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -238132,9 +238132,9 @@
             "date": "2026-11-29",
             "attraction": "Mickey's PhilharMagic",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -238228,9 +238228,9 @@
             "date": "2026-11-29",
             "attraction": "Minnie's House",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -238324,9 +238324,9 @@
             "date": "2026-11-29",
             "attraction": "Monsters, Inc. Ride & Go Seek!",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -238420,9 +238420,9 @@
             "date": "2026-11-29",
             "attraction": "Omnibus",
             "hour": 13,
-            "expected_slots": 0,
+            "expected_slots": 1,
             "valid_slots": 0,
-            "coverage": null
+            "coverage": 0.0
           },
           {
             "date": "2026-11-29",
@@ -238516,9 +238516,9 @@
             "date": "2026-11-29",
             "attraction": "Penny Arcade",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -238612,9 +238612,9 @@
             "date": "2026-11-29",
             "attraction": "Peter Pan's Flight",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -238708,9 +238708,9 @@
             "date": "2026-11-29",
             "attraction": "Pinocchio's Daring Journey",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -238804,9 +238804,9 @@
             "date": "2026-11-29",
             "attraction": "Pirates of the Caribbean",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -238900,9 +238900,9 @@
             "date": "2026-11-29",
             "attraction": "Pooh's Hunny Hunt",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -238996,9 +238996,9 @@
             "date": "2026-11-29",
             "attraction": "Roger Rabbit's Car Toon Spin",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -239092,9 +239092,9 @@
             "date": "2026-11-29",
             "attraction": "Snow White's Adventures",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -239188,9 +239188,9 @@
             "date": "2026-11-29",
             "attraction": "Splash Mountain",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -239284,9 +239284,9 @@
             "date": "2026-11-29",
             "attraction": "Star Tours: The Adventures Continue",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -239380,9 +239380,9 @@
             "date": "2026-11-29",
             "attraction": "Stitch Encounter",
             "hour": 13,
-            "expected_slots": 0,
+            "expected_slots": 1,
             "valid_slots": 0,
-            "coverage": null
+            "coverage": 0.0
           },
           {
             "date": "2026-11-29",
@@ -239476,9 +239476,9 @@
             "date": "2026-11-29",
             "attraction": "Swiss Family Treehouse",
             "hour": 13,
-            "expected_slots": 0,
+            "expected_slots": 1,
             "valid_slots": 0,
-            "coverage": null
+            "coverage": 0.0
           },
           {
             "date": "2026-11-29",
@@ -239572,9 +239572,9 @@
             "date": "2026-11-29",
             "attraction": "The Enchanted Tiki Room: Stitch Presents “Aloha E Komo Mai!”",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -239668,9 +239668,9 @@
             "date": "2026-11-29",
             "attraction": "The Happy Ride with Baymax",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -239764,9 +239764,9 @@
             "date": "2026-11-29",
             "attraction": "Tom Sawyer Island Rafts",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -239860,9 +239860,9 @@
             "date": "2026-11-29",
             "attraction": "Toon Park",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -239956,9 +239956,9 @@
             "date": "2026-11-29",
             "attraction": "Western River Railroad",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -240052,9 +240052,9 @@
             "date": "2026-11-29",
             "attraction": "Westernland Shootin' Gallery",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -240148,9 +240148,9 @@
             "date": "2026-11-29",
             "attraction": "“it's a small world”",
             "hour": 13,
-            "expected_slots": 0,
-            "valid_slots": 0,
-            "coverage": null
+            "expected_slots": 1,
+            "valid_slots": 1,
+            "coverage": 1.0
           },
           {
             "date": "2026-11-29",
@@ -256865,14 +256865,14 @@
             "date": "2026-11-29",
             "attraction": "Alice's Tea Party",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -256880,14 +256880,14 @@
             "date": "2026-11-29",
             "attraction": "Beaver Brothers Explorer Canoes",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -256895,14 +256895,14 @@
             "date": "2026-11-29",
             "attraction": "Big Thunder Mountain",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -256910,14 +256910,14 @@
             "date": "2026-11-29",
             "attraction": "Castle Carrousel",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -256925,14 +256925,14 @@
             "date": "2026-11-29",
             "attraction": "Chip 'n Dale's Treehouse",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -256940,13 +256940,13 @@
             "date": "2026-11-29",
             "attraction": "Cinderella's Fairy Tale Hall",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
+            "observed_state_slots": 3,
             "valid_open_slots": 0,
             "elapsed_open_coverage": 0.0,
             "full_day_open_coverage": 0.0,
-            "missing_state_rate": 0.875,
+            "missing_state_rate": 0.8235294117647058,
             "valid_hours": 0,
             "evaluation_ready": false
           },
@@ -256955,14 +256955,14 @@
             "date": "2026-11-29",
             "attraction": "Country Bear Theater",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -256970,14 +256970,14 @@
             "date": "2026-11-29",
             "attraction": "Donald's Boat",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -256985,14 +256985,14 @@
             "date": "2026-11-29",
             "attraction": "Dumbo The Flying Elephant",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257000,14 +257000,14 @@
             "date": "2026-11-29",
             "attraction": "Enchanted Tale of Beauty and the Beast",
             "major": true,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257015,14 +257015,14 @@
             "date": "2026-11-29",
             "attraction": "Gadget's Go Coaster",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257030,14 +257030,14 @@
             "date": "2026-11-29",
             "attraction": "Goofy's Paint 'n' Play House",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257045,14 +257045,14 @@
             "date": "2026-11-29",
             "attraction": "Haunted Mansion",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257060,14 +257060,14 @@
             "date": "2026-11-29",
             "attraction": "Jungle Cruise: Wildlife Expeditions",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257075,14 +257075,14 @@
             "date": "2026-11-29",
             "attraction": "Mark Twain Riverboat",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257090,14 +257090,14 @@
             "date": "2026-11-29",
             "attraction": "Mickey's PhilharMagic",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257105,14 +257105,14 @@
             "date": "2026-11-29",
             "attraction": "Minnie's House",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257120,14 +257120,14 @@
             "date": "2026-11-29",
             "attraction": "Monsters, Inc. Ride & Go Seek!",
             "major": true,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257135,13 +257135,13 @@
             "date": "2026-11-29",
             "attraction": "Omnibus",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
+            "observed_state_slots": 3,
             "valid_open_slots": 0,
             "elapsed_open_coverage": 0.0,
             "full_day_open_coverage": 0.0,
-            "missing_state_rate": 0.875,
+            "missing_state_rate": 0.8235294117647058,
             "valid_hours": 0,
             "evaluation_ready": false
           },
@@ -257150,14 +257150,14 @@
             "date": "2026-11-29",
             "attraction": "Penny Arcade",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257165,14 +257165,14 @@
             "date": "2026-11-29",
             "attraction": "Peter Pan's Flight",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257180,14 +257180,14 @@
             "date": "2026-11-29",
             "attraction": "Pinocchio's Daring Journey",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257195,14 +257195,14 @@
             "date": "2026-11-29",
             "attraction": "Pirates of the Caribbean",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257210,14 +257210,14 @@
             "date": "2026-11-29",
             "attraction": "Pooh's Hunny Hunt",
             "major": true,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257225,14 +257225,14 @@
             "date": "2026-11-29",
             "attraction": "Roger Rabbit's Car Toon Spin",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257240,14 +257240,14 @@
             "date": "2026-11-29",
             "attraction": "Snow White's Adventures",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257255,14 +257255,14 @@
             "date": "2026-11-29",
             "attraction": "Splash Mountain",
             "major": true,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257270,14 +257270,14 @@
             "date": "2026-11-29",
             "attraction": "Star Tours: The Adventures Continue",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257285,13 +257285,13 @@
             "date": "2026-11-29",
             "attraction": "Stitch Encounter",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
+            "observed_state_slots": 3,
             "valid_open_slots": 0,
             "elapsed_open_coverage": 0.0,
             "full_day_open_coverage": 0.0,
-            "missing_state_rate": 0.875,
+            "missing_state_rate": 0.8235294117647058,
             "valid_hours": 0,
             "evaluation_ready": false
           },
@@ -257300,13 +257300,13 @@
             "date": "2026-11-29",
             "attraction": "Swiss Family Treehouse",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
+            "observed_state_slots": 3,
             "valid_open_slots": 0,
             "elapsed_open_coverage": 0.0,
             "full_day_open_coverage": 0.0,
-            "missing_state_rate": 0.875,
+            "missing_state_rate": 0.8235294117647058,
             "valid_hours": 0,
             "evaluation_ready": false
           },
@@ -257315,14 +257315,14 @@
             "date": "2026-11-29",
             "attraction": "The Enchanted Tiki Room: Stitch Presents “Aloha E Komo Mai!”",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257330,14 +257330,14 @@
             "date": "2026-11-29",
             "attraction": "The Happy Ride with Baymax",
             "major": true,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257345,14 +257345,14 @@
             "date": "2026-11-29",
             "attraction": "Tom Sawyer Island Rafts",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257360,14 +257360,14 @@
             "date": "2026-11-29",
             "attraction": "Toon Park",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257375,14 +257375,14 @@
             "date": "2026-11-29",
             "attraction": "Western River Railroad",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257390,14 +257390,14 @@
             "date": "2026-11-29",
             "attraction": "Westernland Shootin' Gallery",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           },
           {
@@ -257405,14 +257405,14 @@
             "date": "2026-11-29",
             "attraction": "“it's a small world”",
             "major": false,
-            "expected_elapsed_slots": 16,
+            "expected_elapsed_slots": 17,
             "expected_full_day_slots": 48,
-            "observed_state_slots": 2,
-            "valid_open_slots": 2,
-            "elapsed_open_coverage": 0.125,
-            "full_day_open_coverage": 0.041666666666666664,
-            "missing_state_rate": 0.875,
-            "valid_hours": 1,
+            "observed_state_slots": 3,
+            "valid_open_slots": 3,
+            "elapsed_open_coverage": 0.17647058823529413,
+            "full_day_open_coverage": 0.0625,
+            "missing_state_rate": 0.8235294117647058,
+            "valid_hours": 2,
             "evaluation_ready": false
           }
         ]
@@ -262312,7 +262312,7 @@
           "target_date": "2026-11-29",
           "source_age_minutes": null,
           "status": "success",
-          "age_minutes": 26.3,
+          "age_minutes": 36.6,
           "stale": false,
           "last_success_utc": "2026-11-29T03:46:14+00:00",
           "attempts": 31,
@@ -262332,7 +262332,7 @@
           "target_date": "2026-11-29",
           "source_age_minutes": null,
           "status": "success",
-          "age_minutes": 27.0,
+          "age_minutes": 37.3,
           "stale": false,
           "last_success_utc": "2026-11-29T03:45:33+00:00",
           "attempts": 31,
@@ -262352,7 +262352,7 @@
           "target_date": "2026-11-29",
           "source_age_minutes": null,
           "status": "estimated",
-          "age_minutes": 27.0,
+          "age_minutes": 37.3,
           "stale": false,
           "last_success_utc": null,
           "attempts": 31,
@@ -262372,7 +262372,7 @@
           "target_date": "2026-11-29",
           "source_age_minutes": null,
           "status": "failed",
-          "age_minutes": 26.4,
+          "age_minutes": 36.6,
           "stale": false,
           "last_success_utc": null,
           "attempts": 36,
@@ -262390,9 +262390,9 @@
           "latest_attempt_utc": "2026-11-29T03:46:14.140632+00:00",
           "source_observed_utc": "2026-11-29T03:45:46+00:00",
           "target_date": "2026-11-29",
-          "source_age_minutes": 26.8,
+          "source_age_minutes": 37.1,
           "status": "empty",
-          "age_minutes": 26.3,
+          "age_minutes": 36.6,
           "stale": false,
           "last_success_utc": null,
           "attempts": 71,
@@ -262407,19 +262407,19 @@
         {
           "park": "Disneyland",
           "source": "weather",
-          "latest_attempt_utc": "2026-11-29T04:09:32.550443+00:00",
-          "source_observed_utc": "2026-11-29T04:00:00+00:00",
+          "latest_attempt_utc": "2026-11-29T04:22:26.523466+00:00",
+          "source_observed_utc": "2026-11-29T04:15:00+00:00",
           "target_date": "2026-11-29",
-          "source_age_minutes": 12.6,
+          "source_age_minutes": 7.8,
           "status": "success",
-          "age_minutes": 3.0,
+          "age_minutes": 0.4,
           "stale": false,
-          "last_success_utc": "2026-11-29T04:09:32.550443+00:00",
-          "attempts": 860,
+          "last_success_utc": "2026-11-29T04:22:26.523466+00:00",
+          "attempts": 861,
           "failed_attempts": 26,
-          "failure_rate": 0.030232558139534883,
+          "failure_rate": 0.030197444831591175,
           "estimated_attempts": 0,
-          "unavailable_or_estimated_rate": 0.030232558139534883,
+          "unavailable_or_estimated_rate": 0.030197444831591175,
           "url": "https://api.open-meteo.com/v1/forecast",
           "message": "晴れ",
           "sample_note": "Observed attempts only; daily caching can suppress attempts"
