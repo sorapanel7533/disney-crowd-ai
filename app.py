@@ -122,7 +122,6 @@ from utils import (
     get_show_wait_insights,
     load_show_schedules,
     load_show_wait_context,
-    save_show_wait_context,
     get_historical_crowd_rank,
     get_prediction_gap_summary,
     get_wait_trend,
@@ -888,12 +887,8 @@ if dashboard_fast_path and auto_refresh_enabled and (sync_pending or not (wait_r
             st.caption("最新の待ち時間と予報情報を確認しています。")
     refresh_after_initial_load()
 
-new_snapshot = False
-if admin_section is None and wait_ready:
-    try:
-        new_snapshot = runtime_data.record_wait_batch(conn, park, all_df, temperature, rain_mm, fetch_error)
-    except Exception as exc:
-        st.warning(f"現在の待ち時間データを保存できませんでした: {exc}")
+if wait_ready or wait_pending:
+    st.markdown("[Powered by Queue-Times.com](https://queue-times.com/)")
 if fetch_error:
     st.warning('待ち時間の取得に失敗しました。履歴・予測は利用できます。')
     logging.getLogger(__name__).warning('Wait times unavailable for %s: %s', park, fetch_error)
@@ -914,11 +909,6 @@ else:
 
 valid_all_df = get_valid_open_df(all_df)
 valid_target_df = get_valid_open_df(target_df)
-if is_dashboard or new_snapshot:
-    schedules = show_schedules if is_dashboard else load_show_schedules(conn)
-    today_show_schedules = schedules[schedules["target_date"] == str(datetime.now(JST).date())] if not schedules.empty else schedules
-    if new_snapshot:
-        save_show_wait_context(cursor, conn, park, today_show_schedules, valid_target_df)
 if is_dashboard or is_system:
     show_wait_context = load_show_wait_context(conn)
     attraction_status_snapshots = load_attraction_status_snapshots(conn)
@@ -2171,6 +2161,36 @@ elif is_system:
     from data_quality import coverage
     import continuous_evaluation, operations, durable_admin
     quality=coverage(history_df,park,settings['rides'])
+    if is_admin:
+        from collection_monitor import GIT_WARNING_BYTES, summarize
+
+        with st.expander("自動収集の稼働監視", expanded=True):
+            status = summarize(conn, park)
+            st.write(f"{park} · {status['status']} · 有効な保存済み観測 {status['verified_observations']:,}件")
+            st.write("最終収集成功", status["last_collection_success_utc"] or "記録なし")
+            st.write("最終永続保存成功", status["last_saved_success_utc"] or "記録なし")
+            st.write("次の起動予定（日本時間）", status["next_dispatch_jst"])
+            rows = pd.DataFrame(status["windows"]).rename(columns={
+                "window": "期間", "attempts": "収集試行", "successful_attempts": "収集成功",
+                "attempt_rate": "試行成功率", "slots": "必要観測枠", "observed": "取得済み枠",
+                "occupancy": "観測充足率", "missing": "欠測枠", "longest_gap_minutes": "最大連続欠測（分）",
+            })
+            st.dataframe(rows, hide_index=True, width="stretch", column_config={
+                "試行成功率": st.column_config.NumberColumn(format="percent"),
+                "観測充足率": st.column_config.NumberColumn(format="percent"),
+            })
+            st.write("過去30日間の取得・DB障害と復旧", dict(zip(
+                ("API取得失敗", "DB保存失敗", "DBを開けなかった件数", "観測取得の復旧"),
+                (status["failure_counts"][key] for key in ("api_fetch", "db_save", "db_open", "recovered")),
+            )))
+            st.dataframe(pd.DataFrame(status["forecasts"], columns=["予測対象日", "発行UTC", "種類", "確定した実測指数"]),
+                         hide_index=True, width="stretch")
+            db_bytes = runtime_data.path_for(settings["db"]).stat().st_size
+            st.write(f"同期済みDB {db_bytes / 1024**2:.1f} MiB")
+            if db_bytes >= GIT_WARNING_BYTES:
+                st.warning("DB容量が保存上限に近づいています。")
+            st.write("収集成功率は記録された試行の割合です。観測充足率は営業時間内の経過済み15分枠で、施設の80％以上の状態を取得した割合です。")
+            st.link_button("異常・保存失敗・退避ファイルの記録", "https://github.com/sorapanel7533/disney-crowd-ai/actions")
     with st.expander('定期収集の観測率・3日間判定',expanded=False):
         observed_audit=operations.observation_audit(history_df,park)
         st.write('08:00〜22:00 JSTの実際の提供元観測時刻を集計。各枠で施設の80%以上の状態取得が必要です。起動成功件数とは別の指標です。')

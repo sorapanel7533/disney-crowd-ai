@@ -21,11 +21,12 @@ def rows(conn,table):
     return [dict(x) for x in conn.execute(f'SELECT * FROM "{table}"')]
 
 
-def write_delta(before,after,destination,park,run_id):
+def write_delta(before,after,destination,park,run_id,*,tables=None):
     before_tables={x[0] for x in before.execute("SELECT name FROM sqlite_master WHERE type='table'")}
     after_tables={x[0] for x in after.execute("SELECT name FROM sqlite_master WHERE type='table'")}
     changes=[]
-    for table in sorted(TABLES & after_tables):
+    selected = TABLES if tables is None else TABLES & tables
+    for table in sorted(selected & after_tables):
         previous={json.dumps(x,sort_keys=True,ensure_ascii=False) for x in rows(before,table)} if table in before_tables else set()
         for row in rows(after,table):
             if json.dumps(row,sort_keys=True,ensure_ascii=False) not in previous:

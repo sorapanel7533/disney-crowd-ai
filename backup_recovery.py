@@ -8,7 +8,7 @@ import reliability as r
 
 def valid(path):
     try:
-        con=sqlite3.connect(f'file:{Path(path).resolve().as_posix()}?mode=ro',uri=True)
+        con=sqlite3.connect(Path(path).resolve().as_uri()+"?mode=ro",uri=True)
         try: return con.execute('PRAGMA integrity_check').fetchone()[0]=='ok'
         finally: con.close()
     except (sqlite3.Error,OSError): return False
