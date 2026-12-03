@@ -56,15 +56,16 @@ jobs:
             python collection_session.py --data-dir .data --context --force --push
           fi
       - name: Retain failed persistence artifacts
-        if: failure() || steps.collect.outcome == 'failure'
+        if: steps.collect.outcome == 'failure' && steps.collect.outputs.persistence_failed != 'false'
         uses: actions/upload-artifact@v4
         with:
           name: collection-recovery-${{ github.run_id }}
           path: |
-            .data/*.db
+            .data/disneyland.db
+            .data/disneysea.db
             .data/collection-attempts.jsonl
             .data/last-run.json
-            .data/journal/
+            .data/journal/**/${{ github.run_id }}-*.jsonl.gz
           retention-days: 7
           include-hidden-files: true
       - name: Report collection failure

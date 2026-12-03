@@ -99,4 +99,7 @@ if __name__=='__main__':
     p.add_argument('--hourly', action='store_true')
     p.add_argument('--context',action='store_true');p.add_argument('--force',action='store_true');p.add_argument('--push',action='store_true')
     a=p.parse_args();result=run(a.data_dir,a.minutes,a.context,a.force,a.push,scheduled=a.scheduled,hourly=a.hourly);print(json.dumps(result))
+    if output := os.environ.get("GITHUB_OUTPUT"):
+        with Path(output).open("a", encoding="utf-8") as file:
+            file.write(f"persistence_failed={str(result['persistence_failed']).lower()}\n")
     raise SystemExit(1 if result['failed_samples'] or result['persistence_failed'] else 0)
