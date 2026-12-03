@@ -29,13 +29,15 @@ def persist(directory):
     git('commit','-m','Record current observations, evaluations and operational evidence')
     # Bounded transient retry of this same append-only commit, no current-value backfill.
     for attempt in range(3):
-        try: git('push','origin','HEAD:crowd-data');return True
+        try:
+            git('push','origin','HEAD:crowd-data')
+            return attempt + 1
         except subprocess.CalledProcessError:
             if attempt==2: raise RuntimeError('DB commit push failed; retained locally for artifact recovery') from None
             time.sleep(2**attempt)
 
 
-def run(directory,minutes=0,context=False,force=False,push=False,clock=None,sleeper=time.sleep):
+def run(directory,minutes=0,context=False,force=False,push=False,clock=None,sleeper=time.sleep,scheduled=False,hourly=False):
     clock=clock or (lambda:r.utc())
     start=clock();deadline=start+__import__('pandas').Timedelta(minutes=min(max(minutes,0),330))
     results=[];index=0;persist_failed=False
@@ -46,7 +48,11 @@ def run(directory,minutes=0,context=False,force=False,push=False,clock=None,slee
         os.environ['COLLECTOR_SAMPLE_ID']=f'{index:03d}'
         due=next_slot(now-__import__('pandas').Timedelta(minutes=15))
         try:
-            sample=collector.collect(directory,force=force and index==0,context=context and index==0)
+            kwargs = {"force": force and index == 0, "context": context and index == 0}
+            if scheduled:
+                kwargs["scheduled"] = True
+                kwargs["hourly"] = hourly
+            sample = collector.collect(directory, **kwargs)
         except Exception as exc: sample=[{'status':'failed','failure_class':'db_or_processing','message':type(exc).__name__}]
         stamp=r.iso(clock());record={'sample':index,'started_at_utc':r.iso(now),'finished_at_utc':stamp,
             'due_slot_utc':r.iso(due),'event':os.environ.get('COLLECTOR_EVENT','local'),
@@ -55,8 +61,26 @@ def run(directory,minutes=0,context=False,force=False,push=False,clock=None,slee
         with (directory/'collection-attempts.jsonl').open('a',encoding='utf-8') as f: f.write(json.dumps(record,ensure_ascii=False,default=str)+'\n')
         (directory/'last-run.json').write_text(json.dumps(record,ensure_ascii=False,indent=2,default=str),encoding='utf-8')
         if push:
-            try: persist(directory)
-            except RuntimeError: persist_failed=True
+            try:
+                attempts = persist(directory)
+            except (RuntimeError, subprocess.CalledProcessError):
+                persist_failed = True
+                record["persistence"] = "failed"
+            else:
+                if attempts > 1:
+                    record["persistence"] = "recovered"
+                    record["push_attempts"] = attempts
+            if "persistence" in record:
+                # The last-run note and log are retained in the recovery artifact
+                # if the branch is still unreachable. Do not collect the slot again.
+                (directory/'last-run.json').write_text(json.dumps(record, ensure_ascii=False, default=str), encoding='utf-8')
+                with (directory/'collection-attempts.jsonl').open('a',encoding='utf-8') as f:
+                    f.write(json.dumps(record, ensure_ascii=False, default=str)+'\n')
+                if record["persistence"] == "recovered":
+                    try:
+                        persist(directory)
+                    except (RuntimeError, subprocess.CalledProcessError):
+                        persist_failed = True
         index+=1
         if not minutes or not 8<=local.hour<22: break
         following=next_slot(clock())
@@ -71,6 +95,11 @@ def run(directory,minutes=0,context=False,force=False,push=False,clock=None,slee
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--data-dir',type=Path,required=True);p.add_argument('--minutes',type=int,default=0)
+    p.add_argument('--scheduled', action='store_true')
+    p.add_argument('--hourly', action='store_true')
     p.add_argument('--context',action='store_true');p.add_argument('--force',action='store_true');p.add_argument('--push',action='store_true')
-    a=p.parse_args();result=run(a.data_dir,a.minutes,a.context,a.force,a.push);print(json.dumps(result))
+    a=p.parse_args();result=run(a.data_dir,a.minutes,a.context,a.force,a.push,scheduled=a.scheduled,hourly=a.hourly);print(json.dumps(result))
+    if output := os.environ.get("GITHUB_OUTPUT"):
+        with Path(output).open("a", encoding="utf-8") as file:
+            file.write(f"persistence_failed={str(result['persistence_failed']).lower()}\n")
     raise SystemExit(1 if result['failed_samples'] or result['persistence_failed'] else 0)

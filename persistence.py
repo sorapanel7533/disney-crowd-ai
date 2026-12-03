@@ -21,7 +21,7 @@ def snapshot(conn, destination):
 
 def merge_snapshot(conn, path):
     """Insert rows by semantic keys; preserve local observations and manual history."""
-    source=sqlite3.connect(f'file:{Path(path).as_posix()}?mode=ro',uri=True)
+    source=sqlite3.connect(Path(path).resolve().as_uri()+"?mode=ro",uri=True)
     saved=0
     try:
         if source.execute('PRAGMA integrity_check').fetchone()[0]!='ok':

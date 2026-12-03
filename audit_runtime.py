@@ -16,7 +16,7 @@ def audit(directory,runs=None,now=None):
     directory=Path(directory); now=r.utc(now); result={'as_of_utc':r.iso(now),'parks':{},'storage':{}}
     total=0
     for park,settings in utils.PARK_SETTINGS.items():
-        path=directory/settings['db']; con=sqlite3.connect(f'file:{path.resolve().as_posix()}?mode=ro',uri=True)
+        path=directory/settings['db']; con=sqlite3.connect(path.resolve().as_uri()+"?mode=ro",uri=True)
         frame=r.load_history(con)
         result['parks'][park]={'integrity':con.execute('PRAGMA integrity_check').fetchone()[0],
             'db_bytes':path.stat().st_size,'quality':coverage(frame,park,settings['rides'],now),

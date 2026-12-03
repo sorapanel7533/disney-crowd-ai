@@ -1,0 +1,47 @@
+name: Monitor persisted park collection
+on:
+  schedule:
+    - cron: '11,41 * * * *'
+    # Weekly integrity-checked backups at Monday 05:26 JST.
+    - cron: '26 20 * * 0'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: crowd-data-readonly-monitor
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install pandas requests
+      - name: Read durable snapshots
+        run: |
+          git fetch --depth=1 origin refs/heads/crowd-data:refs/remotes/origin/crowd-data
+          git worktree add --detach .data refs/remotes/origin/crowd-data
+          git -C .data log -1 --format='Snapshot %H %cI'
+      - name: Verify collection independently
+        run: python collection_monitor.py .data --output collection-health.json
+      - uses: actions/upload-artifact@v4
+        if: success() && github.event.schedule == '26 20 * * 0'
+        with:
+          name: park-sqlite-backup
+          path: |
+            .data/disneyland.db
+            .data/disneysea.db
+            collection-health.json
+          retention-days: 30
+          include-hidden-files: true
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('collection-health.json') != ''
+        with:
+          name: collection-health
+          path: collection-health.json
+          retention-days: 7
+

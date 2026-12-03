@@ -18,9 +18,10 @@ import continuous_evaluation as evaluation
 import durable_admin
 from data_quality import coverage
 from data_journal import write_delta
+from collection_monitor import park_window
 
 
-def persist_forecasts(conn, history, settings, park, weather, now):
+def persist_forecasts(conn, history, settings, park, weather, now, strict_clock=False):
     """Durable first-issued weekly forecasts, plus a separate previous-evening issue."""
     prediction_history=utils.load_prediction_history(conn)
     daily_history=utils.load_daily_crowd_predictions(conn)
@@ -32,7 +33,7 @@ def persist_forecasts(conn, history, settings, park, weather, now):
     if now.hour==21 and not conn.execute(
         "SELECT 1 FROM daily_crowd_predictions WHERE target_date=? AND forecast_kind='21:00' AND model_version=?",
         (str(tomorrow),r.MODEL_VERSION)).fetchone():
-        targets.append((tomorrow,'21:00'))
+        targets.insert(0, (tomorrow,'21:00'))
     for target,kind in targets:
         temp,rain,source=utils.get_forecast_weather_for_date(weather[4],target,weather[0],weather[1])
         index,pred,reasons=utils.predict_crowd_index_for_date(
@@ -41,20 +42,27 @@ def persist_forecasts(conn, history, settings, park, weather, now):
         features={**pred.attrs.get('features',{}),'weather_source':source,'reasons':reasons,
                   'feature_cutoff_utc':pred.attrs.get('feature_cutoff_utc'),'issuer':'scheduled-collector'}
         issued=max(r.utc(now),r.utc())
+        if kind == '21:00' and strict_clock and (
+            issued.tz_convert(r.JST).hour != 21 or issued.tz_convert(r.JST).date() != now.date()
+        ):
+            continue
         if r.save_daily(conn,target,index,features,kind=kind,generated_at=issued):
             major=pred[pred.Attraction.isin(settings['rides'])].copy()
             major.attrs=pred.attrs.copy()
             r.save_predictions(conn,major,'__ALL__',target_date=target,park=park,generated_at=issued)
 
 
-def collect(destination, force=False, context=False):
+def collect(destination, force=False, context=False, scheduled=False, hourly=False):
     destination=Path(destination); destination.mkdir(parents=True,exist_ok=True)
     os.environ['DISNEY_DB_DIR']=str(destination)
     os.environ['DISNEY_DISABLE_REMOTE_SYNC']='1'
     now=datetime.now(r.JST)
-    if not force and not 8<=now.hour<22:
+    if not force and not scheduled and not 8<=now.hour<22:
         return [{'status':'skipped','reason':'営業時間外（08:00〜22:00 JSTの収集窓）'}]
-    weather=utils.get_weather(); results=[]; reports={}
+    # Use the actual start hour, even after a delayed dispatch. Outside the
+    # hourly maintenance pass, wait capture does not depend on context APIs.
+    weather = None
+    results, reports = [], {}
     run_id=(os.environ['GITHUB_RUN_ID']+'-'+os.environ.get('GITHUB_RUN_ATTEMPT','1')) if os.environ.get('GITHUB_RUN_ID') else r.utc().strftime('%Y%m%dT%H%M%S%f')
     if os.environ.get('COLLECTOR_SAMPLE_ID'): run_id+='-s'+os.environ['COLLECTOR_SAMPLE_ID']
     event=os.environ.get('COLLECTOR_EVENT',os.environ.get('GITHUB_EVENT_NAME','local'))
@@ -67,59 +75,105 @@ def collect(destination, force=False, context=False):
         except (sqlite3.Error,OSError) as exc:
             results.append({**result,'failure_class':'db_open','message':type(exc).__name__})
             continue
-        latest=conn.execute('SELECT max(fetched_at_utc) FROM wait_times WHERE quality=?',('valid',)).fetchone()[0]
-        if not force and latest and 0<=(r.utc()-r.utc(latest)).total_seconds()<300:
-            results.append({'park':park,'status':'skipped','reason':'A current collection was persisted less than five minutes ago; no duplicate API request'})
-            conn.close();continue
+        maintenance = not scheduled or hourly
+        evening = scheduled and now.hour == 21
+        if evening:
+            tomorrow = str(now.date() + timedelta(days=1))
+            evening = not conn.execute(
+                "SELECT 1 FROM daily_crowd_predictions WHERE target_date=? AND forecast_kind='21:00' AND model_version=?",
+                (tomorrow, r.MODEL_VERSION),
+            ).fetchone()
+        maintenance = maintenance or evening
+        bounds = park_window(conn, park, now.date()) if scheduled else None
+        recent = conn.execute("SELECT max(fetched_at_utc) FROM wait_times WHERE quality='valid'").fetchone()[0]
+        opening, closing = bounds[:2] if bounds else (None, None)
+        preopening = opening - pd.Timedelta(hours=1) if opening is not None else None
+        in_window = not scheduled or preopening <= now < closing
+        fetch_due = force or ((in_window or hourly) and not (
+            recent and 0 <= (r.utc()-r.utc(recent)).total_seconds() < 300
+        ))
+        if not fetch_due and not admin_payload and (not scheduled or not maintenance):
+            results.append({'park':park,'status':'skipped','reason':'outside cadence or recently captured'})
+            conn.close()
+            continue
         with tempfile.TemporaryDirectory(dir=destination) as temp:
             before_path=Path(temp)/'before.db'; snapshot(conn,before_path)
             try:
-                try:
-                    frame,_=utils.fetch_wait_times(settings)
-                    count=utils.save_wait_times(cursor,conn,frame,weather[0],weather[1],park)
-                    usable=r.fresh_open(frame)
-                    r.record_collection(conn,park,'success',f'{len(frame)}施設 / 有効営業中{len(usable)}施設',count)
-                    result.update(status='success',received=len(frame),inserted=count,observed_at=frame.UpdatedUTC.max(),
-                        open_positive=int(usable.Wait.gt(0).sum()),open_zero=int(usable.Wait.eq(0).sum()),
-                        closed=int(frame.Open.eq(False).sum()),source_stale=int((pd.to_datetime(frame.UpdatedUTC,utc=True)<r.utc()-pd.Timedelta(minutes=20)).sum()))
-                except Exception as exc:
-                    r.record_collection(conn,park,'failed',str(exc)); result['message']=str(exc)
-                    result['failure_class']='db_save' if isinstance(exc,sqlite3.Error) else 'api_fetch'
+                result['observation_status'] = 'skipped'
+                result['status'] = 'skipped'
+                if fetch_due:
+                    try:
+                        frame, _ = utils.fetch_wait_times(settings)
+                    except Exception as exc:
+                        r.record_collection(conn, park, 'failed', type(exc).__name__)
+                        result.update(status='failed', observation_status='failed', failure_class='api_fetch',
+                                      message=type(exc).__name__)
+                    else:
+                        sample_weather = weather or conn.execute(
+                            "SELECT temperature, rain FROM weather_snapshots WHERE park=? AND target_date=? ORDER BY rowid DESC LIMIT 1",
+                            (park, str(now.date())),
+                        ).fetchone() or (None, None)
+                        count = utils.save_wait_times(cursor, conn, frame, sample_weather[0], sample_weather[1], park)
+                        usable = r.fresh_open(frame)
+                        r.record_collection(conn, park, 'success', f'{len(frame)}施設 / 有効営業中{len(usable)}施設', count)
+                        result.update(status='success', observation_status='success', received=len(frame),
+                            inserted=count, observed_at=frame.UpdatedUTC.max(),
+                            open_positive=int(usable.Wait.gt(0).sum()),open_zero=int(usable.Wait.eq(0).sum()),
+                            closed=int(frame.Open.eq(False).sum()),source_stale=int((pd.to_datetime(frame.UpdatedUTC,utc=True)<r.utc()-pd.Timedelta(minutes=20)).sum()))
                 if admin_payload and admin_payload['park']==park:
                     result['admin_acknowledged']=durable_admin.apply(conn,admin_payload)
-                operations.source_check(conn,park,'weather','success' if r.finite(weather[0]) is not None else 'failed',weather[2],now.date(),'https://api.open-meteo.com/v1/forecast',observed_at=weather[4].attrs.get('observed_at_utc'))
-                history=utils.load_history(conn)
-                result['evaluated_predictions']=r.evaluate_predictions(conn,base['rides'])
-                utils.update_daily_crowd_feedback(cursor,conn,history,settings,park)
-                if r.finite(weather[0]) is not None: utils.save_weather_snapshot(cursor,conn,park,weather[0],weather[1],weather[2])
-                if context:
-                    utils.auto_collect_prediction_context(cursor,conn,park)
-                    utils.auto_fetch_dpa_if_needed(cursor,conn,settings,park)
-                    latest=conn.execute("SELECT max(checked_at_utc) FROM source_checks WHERE park=? AND source='ticket_price'",(park,)).fetchone()[0]
-                    if not latest or r.utc()-r.utc(latest)>pd.Timedelta(hours=6):
-                        check=conn.execute("SELECT fetched_at,status,message,target_date FROM data_fetch_logs WHERE park=? AND source='ticket_price' ORDER BY fetched_at DESC LIMIT 1",(park,)).fetchone()
-                        if check:
-                            fetched_at=datetime.fromisoformat(str(check[0]))
-                            if fetched_at.tzinfo is None: fetched_at=fetched_at.replace(tzinfo=utils.JST)
-                            source_url=utils.OFFICIAL_TICKET_URL if '公式' in str(check[2]) else utils.CASTEL_TICKET_URL
-                            operations.source_check(conn,park,'ticket_price',check[1],check[2],check[3],source_url,observed_at=fetched_at.isoformat())
-                context_checks(conn,park)
-                persist_forecasts(conn,history,settings,park,weather,now)
-                result['shadow_evaluated']=evaluation.evaluate(conn,history)
-                result['shadow_issued']=evaluation.issue(conn,history,settings,park)
-                reports[park]={'quality':coverage(history,park,settings['rides']),'evaluation':evaluation.report(conn),'sources':operations.freshness(conn)}
+                if maintenance:
+                    if weather is None:
+                        weather = utils.get_weather()
+                    operations.source_check(conn,park,'weather','success' if r.finite(weather[0]) is not None else 'failed',weather[2],now.date(),'https://api.open-meteo.com/v1/forecast',observed_at=weather[4].attrs.get('observed_at_utc'))
+                    history=utils.load_history(conn)
+                    result['evaluated_predictions']=r.evaluate_predictions(conn,base['rides'])
+                    utils.update_daily_crowd_feedback(cursor,conn,history,settings,park)
+                    if r.finite(weather[0]) is not None: utils.save_weather_snapshot(cursor,conn,park,weather[0],weather[1],weather[2])
+                    if scheduled:
+                        persist_forecasts(conn,history,settings,park,weather,now,True)
+                    else:
+                        persist_forecasts(conn,history,settings,park,weather,now)
+                    if context or hourly:
+                        utils.auto_collect_prediction_context(cursor,conn,park)
+                        utils.auto_fetch_dpa_if_needed(cursor,conn,settings,park)
+                        latest=conn.execute("SELECT max(checked_at_utc) FROM source_checks WHERE park=? AND source='ticket_price'",(park,)).fetchone()[0]
+                        if not latest or r.utc()-r.utc(latest)>pd.Timedelta(hours=6):
+                            check=conn.execute("SELECT fetched_at,status,message,target_date FROM data_fetch_logs WHERE park=? AND source='ticket_price' ORDER BY fetched_at DESC LIMIT 1",(park,)).fetchone()
+                            if check:
+                                fetched_at=datetime.fromisoformat(str(check[0]))
+                                if fetched_at.tzinfo is None: fetched_at=fetched_at.replace(tzinfo=utils.JST)
+                                source_url=utils.OFFICIAL_TICKET_URL if '公式' in str(check[2]) else utils.CASTEL_TICKET_URL
+                                operations.source_check(conn,park,'ticket_price',check[1],check[2],check[3],source_url,observed_at=fetched_at.isoformat())
+                    context_checks(conn,park)
+                    result['shadow_evaluated']=evaluation.evaluate(conn,history)
+                    result['shadow_issued']=evaluation.issue(conn,history,settings,park)
+                    if not scheduled:
+                        reports[park]={'quality':coverage(history,park,settings['rides']),'evaluation':evaluation.report(conn),'sources':operations.freshness(conn)}
+                if fetch_due and result['observation_status'] == 'success' and count:
+                    schedules = utils.load_show_schedules(conn)
+                    if not schedules.empty:
+                        utils.save_show_wait_context(cursor, conn, park,
+                            schedules[schedules['target_date'].eq(str(now.date()))],
+                            usable[usable.Attraction.isin(settings['rides'])])
             except Exception as exc:
                 result.update(status='failed',processing_error=str(exc),failure_class='db_save' if isinstance(exc,sqlite3.Error) else 'forecast_or_context')
             finally:
+                if result.get("failure_class") == "db_save" and result.get("observation_status") == "skipped" and fetch_due:
+                    result["observation_status"] = "failed"
                 result['duration_seconds']=round(time.monotonic()-started,3)
                 with conn:
                     conn.execute('INSERT OR REPLACE INTO operation_runs VALUES (?,?,?,?,?,?,?)',(f'{park}|{run_id}',start,r.iso(),event,str(run_id),result['status'],json.dumps(result,ensure_ascii=False)))
                 before=sqlite3.connect(before_path)
-                try: result['journal']=write_delta(before,conn,destination,park,run_id)
+                tables = None if maintenance or admin_payload else {
+                    "wait_times", "collection_runs", "operation_runs", "show_wait_context",
+                }
+                try: result['journal']=write_delta(before,conn,destination,park,run_id,tables=tables)
                 finally: before.close()
                 conn.execute('PRAGMA wal_checkpoint(TRUNCATE)'); conn.close()
         results.append(result)
-    (destination/'operational-report.json').write_text(json.dumps({'generated_at_utc':r.iso(),'parks':reports},ensure_ascii=False,indent=2,default=str),encoding='utf-8')
+    if reports:
+        (destination/'operational-report.json').write_text(json.dumps({'generated_at_utc':r.iso(),'parks':reports},ensure_ascii=False,indent=2,default=str),encoding='utf-8')
     return results
 
 
