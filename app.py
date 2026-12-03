@@ -1372,7 +1372,7 @@ if display_mode == "ダッシュボード":
         )
 
     st.subheader("🎭 ショー・パレードの公演時刻")
-    park_schedules = schedules[schedules.get("park", pd.Series(index=schedules.index, dtype=str)).eq(park)].copy() if not schedules.empty else pd.DataFrame()
+    park_schedules = show_schedules[show_schedules.get("park", pd.Series(index=show_schedules.index, dtype=str)).eq(park)].copy() if not show_schedules.empty else pd.DataFrame()
     today = datetime.now(JST).date()
     if not park_schedules.empty and "target_date" in park_schedules:
         park_schedules["target_date"] = pd.to_datetime(park_schedules["target_date"], errors="coerce").dt.date
