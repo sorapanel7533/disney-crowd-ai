@@ -1,10 +1,10 @@
 {
   "sample": 0,
-  "started_at_utc": "2026-12-04T09:09:37.686521+00:00",
-  "finished_at_utc": "2026-12-04T09:18:06.473429+00:00",
-  "due_slot_utc": "2026-12-04T09:07:00+00:00",
+  "started_at_utc": "2026-12-04T11:34:14.738070+00:00",
+  "finished_at_utc": "2026-12-04T11:34:16.379407+00:00",
+  "due_slot_utc": "2026-12-04T11:22:00+00:00",
   "event": "schedule",
-  "github_run_id": "47303777080",
+  "github_run_id": "47326270327",
   "results": [
     {
       "park": "DisneySea",
@@ -12,43 +12,23 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-04T09:06:03+00:00",
-      "open_positive": 24,
-      "open_zero": 2,
+      "observed_at": "2026-12-04T11:31:13+00:00",
+      "open_positive": 17,
+      "open_zero": 9,
       "closed": 7,
       "source_stale": 0,
-      "evaluated_predictions": 0,
-      "shadow_evaluated": 0,
-      "shadow_issued": 165,
-      "duration_seconds": 228.503,
+      "duration_seconds": 0.728,
       "journal": {
-        "path": "journal/2026-12/47303777080-1-s000-DisneySea.jsonl.gz",
-        "changes": 732,
-        "compressed_bytes": 34300,
-        "sha256": "91a7d0693ce92c3dabca0005f3abf579b6bd3bfbe1ab22f0ce68aab7f96d964a"
+        "path": "journal/2026-12/47326270327-1-s000-DisneySea.jsonl.gz",
+        "changes": 40,
+        "compressed_bytes": 1893,
+        "sha256": "724b6262ee4aafaf68208c10d552027e7c1f84a3c832d43077104e846759bc17"
       }
     },
     {
       "park": "Disneyland",
-      "status": "success",
-      "observation_status": "success",
-      "received": 37,
-      "inserted": 37,
-      "observed_at": "2026-12-04T09:11:13+00:00",
-      "open_positive": 20,
-      "open_zero": 8,
-      "closed": 9,
-      "source_stale": 0,
-      "evaluated_predictions": 0,
-      "shadow_evaluated": 0,
-      "shadow_issued": 175,
-      "duration_seconds": 271.802,
-      "journal": {
-        "path": "journal/2026-12/47303777080-1-s000-Disneyland.jsonl.gz",
-        "changes": 433,
-        "compressed_bytes": 19402,
-        "sha256": "dbc6f4b6aea7b7d35978153309e104c747c594f115e01600899b2a05b83997d0"
-      }
+      "status": "skipped",
+      "reason": "outside cadence or recently captured"
     }
   ]
 }
