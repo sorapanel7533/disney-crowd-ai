@@ -1,10 +1,10 @@
 {
   "sample": 0,
-  "started_at_utc": "2026-12-06T03:59:08.488035+00:00",
-  "finished_at_utc": "2026-12-06T03:59:13.522743+00:00",
-  "due_slot_utc": "2026-12-06T03:52:00+00:00",
+  "started_at_utc": "2026-12-06T10:15:40.599533+00:00",
+  "finished_at_utc": "2026-12-06T10:17:38.203154+00:00",
+  "due_slot_utc": "2026-12-06T10:07:00+00:00",
   "event": "schedule",
-  "github_run_id": "47605883550",
+  "github_run_id": "47637419632",
   "results": [
     {
       "park": "DisneySea",
@@ -12,17 +12,20 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-06T03:56:12+00:00",
-      "open_positive": 25,
+      "observed_at": "2026-12-06T10:11:27+00:00",
+      "open_positive": 24,
       "open_zero": 2,
-      "closed": 6,
+      "closed": 7,
       "source_stale": 0,
-      "duration_seconds": 1.259,
+      "evaluated_predictions": 15,
+      "shadow_evaluated": 0,
+      "shadow_issued": 0,
+      "duration_seconds": 55.371,
       "journal": {
-        "path": "journal/2026-12/47605883550-1-s000-DisneySea.jsonl.gz",
-        "changes": 48,
-        "compressed_bytes": 2020,
-        "sha256": "ada84e88143333bb2f992cfd792b4a9691e7ef01ce236f0dd148066cd5017061"
+        "path": "journal/2026-12/47637419632-1-s000-DisneySea.jsonl.gz",
+        "changes": 959,
+        "compressed_bytes": 45607,
+        "sha256": "728f7f9b4855acf7acd5b53d7f520f48e739b774cd064391eb9dab6bc0d2820b"
       }
     },
     {
@@ -31,17 +34,20 @@
       "observation_status": "success",
       "received": 37,
       "inserted": 37,
-      "observed_at": "2026-12-06T03:55:59+00:00",
-      "open_positive": 31,
+      "observed_at": "2026-12-06T10:11:17+00:00",
+      "open_positive": 29,
       "open_zero": 2,
-      "closed": 4,
+      "closed": 6,
       "source_stale": 0,
-      "duration_seconds": 1.251,
+      "evaluated_predictions": 14,
+      "shadow_evaluated": 0,
+      "shadow_issued": 0,
+      "duration_seconds": 55.17,
       "journal": {
-        "path": "journal/2026-12/47605883550-1-s000-Disneyland.jsonl.gz",
-        "changes": 56,
-        "compressed_bytes": 2153,
-        "sha256": "34afd28593adca79c975fc58c6b3824608b094e10d8d65cd19b2305bd280de8c"
+        "path": "journal/2026-12/47637419632-1-s000-Disneyland.jsonl.gz",
+        "changes": 957,
+        "compressed_bytes": 46417,
+        "sha256": "8747693d6c62988fa209223ef8570dc9a9e03f371857186765975fdfa2ea3498"
       }
     }
   ]
