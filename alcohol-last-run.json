@@ -1,37 +1,440 @@
 {
-  "run_id": "weekly:2026-W49:20261206T022634472641",
-  "status": "failed",
-  "finished_at_utc": "2026-12-06T02:27:04.777871+00:00",
-  "reason": "official_source_timeout: /robots.txt",
+  "run_id": "weekly:2026-W50:20261206T213250842054",
+  "week": "2026-W50",
+  "status": "partial",
+  "finished_at_utc": "2026-12-06T21:34:25.276550+00:00",
+  "target_stores": 44,
+  "successful_stores": 39,
+  "stores_with_products": 38,
+  "products": 147,
+  "priced_products": 147,
+  "dated_products": 19,
+  "unconfirmed_stores": 6,
+  "quarantined_stores": [
+    "tdl:347",
+    "tds:416",
+    "tds:436",
+    "tds:430"
+  ],
+  "failures": {
+    "tdl:318": "Ambiguous suspension period"
+  },
+  "diffs": 6,
   "source": {
     "user_agent": "DisneyCrowdAI/3.1",
-    "requests": 2,
-    "failed_requests": 2,
-    "policy": {},
+    "requests": 48,
+    "failed_requests": 0,
+    "policy": {
+      "robots": {
+        "url": "https://www.tokyodisneyresort.jp/robots.txt",
+        "sha256": "4aeb2fc617a4abdffa041b367253eb0e8b3fcf311c8b2fdd7a1cf838c6057f59",
+        "checked_at_utc": "2026-12-06T21:32:51.097874+00:00"
+      },
+      "terms": {
+        "url": "https://www.tokyodisneyresort.jp/legal.html",
+        "sha256": "a18c932d1279b72b7c23bd6a9b5fd2d32d86c63c58eaf57205a342b1fb6b0459",
+        "checked_at_utc": "2026-12-06T21:32:52.909184+00:00",
+        "scope": "Minimum factual menu names, published prices/dates, store relationships and official links. No copied images, HTML, creative descriptions, authentication, purchase pages or bypass. A robots allow is not a content reuse license. Changed terms require renewed review."
+      }
+    },
     "request_log": [
       {
         "path": "/robots.txt",
-        "started_at_utc": "2026-12-06T02:26:34.473065+00:00",
-        "error": "timeout",
-        "finished_at_utc": "2026-12-06T02:26:49.683650+00:00",
-        "seconds": 15.211
+        "started_at_utc": "2026-12-06T21:32:50.843653+00:00",
+        "http_status": 200,
+        "bytes": 157,
+        "finished_at_utc": "2026-12-06T21:32:51.097273+00:00",
+        "seconds": 0.25
       },
       {
-        "path": "/robots.txt",
-        "started_at_utc": "2026-12-06T02:26:49.683796+00:00",
-        "error": "timeout",
-        "finished_at_utc": "2026-12-06T02:27:04.777795+00:00",
-        "seconds": 15.094
+        "path": "/legal.html",
+        "started_at_utc": "2026-12-06T21:32:52.848212+00:00",
+        "http_status": 200,
+        "bytes": 36546,
+        "finished_at_utc": "2026-12-06T21:32:52.894913+00:00",
+        "seconds": 0.047
+      },
+      {
+        "path": "/tdl/restaurant/list/",
+        "started_at_utc": "2026-12-06T21:32:54.848627+00:00",
+        "http_status": 200,
+        "bytes": 606007,
+        "finished_at_utc": "2026-12-06T21:32:54.946168+00:00",
+        "seconds": 0.094
+      },
+      {
+        "path": "/tds/restaurant/list/",
+        "started_at_utc": "2026-12-06T21:32:56.853216+00:00",
+        "http_status": 200,
+        "bytes": 648033,
+        "finished_at_utc": "2026-12-06T21:32:56.988332+00:00",
+        "seconds": 0.14
+      },
+      {
+        "path": "/tdl/restaurant/food/300/",
+        "started_at_utc": "2026-12-06T21:32:58.850326+00:00",
+        "http_status": 200,
+        "bytes": 46695,
+        "finished_at_utc": "2026-12-06T21:32:58.888229+00:00",
+        "seconds": 0.047
+      },
+      {
+        "path": "/tdl/restaurant/food/306/",
+        "started_at_utc": "2026-12-06T21:33:00.852033+00:00",
+        "http_status": 200,
+        "bytes": 52214,
+        "finished_at_utc": "2026-12-06T21:33:01.370318+00:00",
+        "seconds": 0.515
+      },
+      {
+        "path": "/tdl/restaurant/food/313/",
+        "started_at_utc": "2026-12-06T21:33:02.855466+00:00",
+        "http_status": 200,
+        "bytes": 45964,
+        "finished_at_utc": "2026-12-06T21:33:03.760875+00:00",
+        "seconds": 0.891
+      },
+      {
+        "path": "/tdl/restaurant/food/323/",
+        "started_at_utc": "2026-12-06T21:33:04.860108+00:00",
+        "http_status": 200,
+        "bytes": 39799,
+        "finished_at_utc": "2026-12-06T21:33:05.989681+00:00",
+        "seconds": 1.125
+      },
+      {
+        "path": "/tdl/restaurant/food/327/",
+        "started_at_utc": "2026-12-06T21:33:06.869688+00:00",
+        "http_status": 200,
+        "bytes": 36776,
+        "finished_at_utc": "2026-12-06T21:33:07.283119+00:00",
+        "seconds": 0.422
+      },
+      {
+        "path": "/tdl/restaurant/food/332/",
+        "started_at_utc": "2026-12-06T21:33:08.864815+00:00",
+        "http_status": 200,
+        "bytes": 45474,
+        "finished_at_utc": "2026-12-06T21:33:08.933351+00:00",
+        "seconds": 0.063
+      },
+      {
+        "path": "/tdl/restaurant/food/318/",
+        "started_at_utc": "2026-12-06T21:33:10.860046+00:00",
+        "http_status": 200,
+        "bytes": 49424,
+        "finished_at_utc": "2026-12-06T21:33:10.970088+00:00",
+        "seconds": 0.11
+      },
+      {
+        "path": "/tdl/restaurant/food/333/",
+        "started_at_utc": "2026-12-06T21:33:12.869130+00:00",
+        "http_status": 200,
+        "bytes": 37845,
+        "finished_at_utc": "2026-12-06T21:33:12.975816+00:00",
+        "seconds": 0.11
+      },
+      {
+        "path": "/tdl/restaurant/food/326/",
+        "started_at_utc": "2026-12-06T21:33:14.857242+00:00",
+        "http_status": 200,
+        "bytes": 40827,
+        "finished_at_utc": "2026-12-06T21:33:15.460172+00:00",
+        "seconds": 0.594
+      },
+      {
+        "path": "/tdl/restaurant/food/322/",
+        "started_at_utc": "2026-12-06T21:33:16.860027+00:00",
+        "http_status": 200,
+        "bytes": 34555,
+        "finished_at_utc": "2026-12-06T21:33:16.947452+00:00",
+        "seconds": 0.079
+      },
+      {
+        "path": "/tdl/restaurant/food/499/",
+        "started_at_utc": "2026-12-06T21:33:18.863384+00:00",
+        "http_status": 200,
+        "bytes": 33730,
+        "finished_at_utc": "2026-12-06T21:33:19.864666+00:00",
+        "seconds": 1.0
+      },
+      {
+        "path": "/tdl/restaurant/food/339/",
+        "started_at_utc": "2026-12-06T21:33:20.869991+00:00",
+        "http_status": 200,
+        "bytes": 44720,
+        "finished_at_utc": "2026-12-06T21:33:21.366742+00:00",
+        "seconds": 0.5
+      },
+      {
+        "path": "/tdl/restaurant/food/336/",
+        "started_at_utc": "2026-12-06T21:33:22.856577+00:00",
+        "http_status": 200,
+        "bytes": 43165,
+        "finished_at_utc": "2026-12-06T21:33:22.988731+00:00",
+        "seconds": 0.125
+      },
+      {
+        "path": "/tdl/restaurant/food/338/",
+        "started_at_utc": "2026-12-06T21:33:24.860797+00:00",
+        "http_status": 200,
+        "bytes": 50410,
+        "finished_at_utc": "2026-12-06T21:33:26.106811+00:00",
+        "seconds": 1.25
+      },
+      {
+        "path": "/tdl/restaurant/food/335/",
+        "started_at_utc": "2026-12-06T21:33:26.867687+00:00",
+        "http_status": 200,
+        "bytes": 48299,
+        "finished_at_utc": "2026-12-06T21:33:27.383118+00:00",
+        "seconds": 0.516
+      },
+      {
+        "path": "/tdl/restaurant/food/344/",
+        "started_at_utc": "2026-12-06T21:33:28.865476+00:00",
+        "http_status": 200,
+        "bytes": 48201,
+        "finished_at_utc": "2026-12-06T21:33:30.155029+00:00",
+        "seconds": 1.297
+      },
+      {
+        "path": "/tdl/restaurant/food/347/",
+        "started_at_utc": "2026-12-06T21:33:30.862500+00:00",
+        "http_status": 200,
+        "bytes": 34455,
+        "finished_at_utc": "2026-12-06T21:33:31.859124+00:00",
+        "seconds": 1.0
+      },
+      {
+        "path": "/tdl/restaurant/food/290/",
+        "started_at_utc": "2026-12-06T21:33:32.864469+00:00",
+        "http_status": 200,
+        "bytes": 43615,
+        "finished_at_utc": "2026-12-06T21:33:33.443827+00:00",
+        "seconds": 0.579
+      },
+      {
+        "path": "/tdl/restaurant/food/352/",
+        "started_at_utc": "2026-12-06T21:33:34.868272+00:00",
+        "http_status": 200,
+        "bytes": 58918,
+        "finished_at_utc": "2026-12-06T21:33:35.479653+00:00",
+        "seconds": 0.61
+      },
+      {
+        "path": "/tds/restaurant/food/400/",
+        "started_at_utc": "2026-12-06T21:33:36.863260+00:00",
+        "http_status": 200,
+        "bytes": 68205,
+        "finished_at_utc": "2026-12-06T21:33:37.448607+00:00",
+        "seconds": 0.579
+      },
+      {
+        "path": "/tds/restaurant/food/403/",
+        "started_at_utc": "2026-12-06T21:33:38.866671+00:00",
+        "http_status": 200,
+        "bytes": 62916,
+        "finished_at_utc": "2026-12-06T21:33:40.366059+00:00",
+        "seconds": 1.5
+      },
+      {
+        "path": "/tds/restaurant/food/412/",
+        "started_at_utc": "2026-12-06T21:33:40.861409+00:00",
+        "http_status": 200,
+        "bytes": 53177,
+        "finished_at_utc": "2026-12-06T21:33:42.241860+00:00",
+        "seconds": 1.375
+      },
+      {
+        "path": "/tds/restaurant/food/408/",
+        "started_at_utc": "2026-12-06T21:33:42.859914+00:00",
+        "http_status": 200,
+        "bytes": 67865,
+        "finished_at_utc": "2026-12-06T21:33:44.397999+00:00",
+        "seconds": 1.532
+      },
+      {
+        "path": "/tds/restaurant/food/416/",
+        "started_at_utc": "2026-12-06T21:33:44.863504+00:00",
+        "http_status": 200,
+        "bytes": 39806,
+        "finished_at_utc": "2026-12-06T21:33:45.242766+00:00",
+        "seconds": 0.375
+      },
+      {
+        "path": "/tds/restaurant/food/436/",
+        "started_at_utc": "2026-12-06T21:33:46.871573+00:00",
+        "http_status": 200,
+        "bytes": 36536,
+        "finished_at_utc": "2026-12-06T21:33:46.935796+00:00",
+        "seconds": 0.063
+      },
+      {
+        "path": "/tds/restaurant/food/425/",
+        "started_at_utc": "2026-12-06T21:33:48.880414+00:00",
+        "http_status": 200,
+        "bytes": 50439,
+        "finished_at_utc": "2026-12-06T21:33:48.941533+00:00",
+        "seconds": 0.063
+      },
+      {
+        "path": "/tds/restaurant/food/429/",
+        "started_at_utc": "2026-12-06T21:33:50.886246+00:00",
+        "http_status": 200,
+        "bytes": 48816,
+        "finished_at_utc": "2026-12-06T21:33:51.561583+00:00",
+        "seconds": 0.688
+      },
+      {
+        "path": "/tds/restaurant/food/426/",
+        "started_at_utc": "2026-12-06T21:33:52.875390+00:00",
+        "http_status": 200,
+        "bytes": 32611,
+        "finished_at_utc": "2026-12-06T21:33:53.172733+00:00",
+        "seconds": 0.297
+      },
+      {
+        "path": "/tds/restaurant/food/441/",
+        "started_at_utc": "2026-12-06T21:33:54.878640+00:00",
+        "http_status": 200,
+        "bytes": 59861,
+        "finished_at_utc": "2026-12-06T21:33:54.936678+00:00",
+        "seconds": 0.063
+      },
+      {
+        "path": "/tds/restaurant/food/422/",
+        "started_at_utc": "2026-12-06T21:33:56.880870+00:00",
+        "http_status": 200,
+        "bytes": 61199,
+        "finished_at_utc": "2026-12-06T21:33:58.249396+00:00",
+        "seconds": 1.375
+      },
+      {
+        "path": "/tds/restaurant/food/430/",
+        "started_at_utc": "2026-12-06T21:33:58.882885+00:00",
+        "http_status": 200,
+        "bytes": 35972,
+        "finished_at_utc": "2026-12-06T21:33:58.947512+00:00",
+        "seconds": 0.063
+      },
+      {
+        "path": "/tds/restaurant/food/432/",
+        "started_at_utc": "2026-12-06T21:34:00.878164+00:00",
+        "http_status": 200,
+        "bytes": 57088,
+        "finished_at_utc": "2026-12-06T21:34:00.925744+00:00",
+        "seconds": 0.047
+      },
+      {
+        "path": "/tds/restaurant/food/453/",
+        "started_at_utc": "2026-12-06T21:34:02.884016+00:00",
+        "http_status": 200,
+        "bytes": 39232,
+        "finished_at_utc": "2026-12-06T21:34:03.371115+00:00",
+        "seconds": 0.5
+      },
+      {
+        "path": "/tds/restaurant/food/451/",
+        "started_at_utc": "2026-12-06T21:34:04.872540+00:00",
+        "http_status": 200,
+        "bytes": 70201,
+        "finished_at_utc": "2026-12-06T21:34:04.936429+00:00",
+        "seconds": 0.063
+      },
+      {
+        "path": "/tds/restaurant/food/456/",
+        "started_at_utc": "2026-12-06T21:34:06.872515+00:00",
+        "http_status": 200,
+        "bytes": 64591,
+        "finished_at_utc": "2026-12-06T21:34:07.152562+00:00",
+        "seconds": 0.281
+      },
+      {
+        "path": "/tds/restaurant/food/459/",
+        "started_at_utc": "2026-12-06T21:34:08.881206+00:00",
+        "http_status": 200,
+        "bytes": 59550,
+        "finished_at_utc": "2026-12-06T21:34:08.963502+00:00",
+        "seconds": 0.078
+      },
+      {
+        "path": "/tds/restaurant/food/452/",
+        "started_at_utc": "2026-12-06T21:34:10.876128+00:00",
+        "http_status": 200,
+        "bytes": 35124,
+        "finished_at_utc": "2026-12-06T21:34:10.915578+00:00",
+        "seconds": 0.031
+      },
+      {
+        "path": "/tds/restaurant/food/409/",
+        "started_at_utc": "2026-12-06T21:34:12.874853+00:00",
+        "http_status": 200,
+        "bytes": 53065,
+        "finished_at_utc": "2026-12-06T21:34:12.927362+00:00",
+        "seconds": 0.047
+      },
+      {
+        "path": "/tds/restaurant/food/410/",
+        "started_at_utc": "2026-12-06T21:34:14.876320+00:00",
+        "http_status": 200,
+        "bytes": 35724,
+        "finished_at_utc": "2026-12-06T21:34:15.275592+00:00",
+        "seconds": 0.391
+      },
+      {
+        "path": "/tds/restaurant/food/413/",
+        "started_at_utc": "2026-12-06T21:34:16.873727+00:00",
+        "http_status": 200,
+        "bytes": 52577,
+        "finished_at_utc": "2026-12-06T21:34:18.187149+00:00",
+        "seconds": 1.313
+      },
+      {
+        "path": "/tds/restaurant/food/414/",
+        "started_at_utc": "2026-12-06T21:34:18.882858+00:00",
+        "http_status": 200,
+        "bytes": 46986,
+        "finished_at_utc": "2026-12-06T21:34:20.140227+00:00",
+        "seconds": 1.266
+      },
+      {
+        "path": "/tds/restaurant/food/463/",
+        "started_at_utc": "2026-12-06T21:34:20.879837+00:00",
+        "http_status": 200,
+        "bytes": 53592,
+        "finished_at_utc": "2026-12-06T21:34:21.326731+00:00",
+        "seconds": 0.453
+      },
+      {
+        "path": "/tds/restaurant/food/418/",
+        "started_at_utc": "2026-12-06T21:34:22.876604+00:00",
+        "http_status": 200,
+        "bytes": 60647,
+        "finished_at_utc": "2026-12-06T21:34:22.984925+00:00",
+        "seconds": 0.109
+      },
+      {
+        "path": "/tds/restaurant/food/421/",
+        "started_at_utc": "2026-12-06T21:34:24.880816+00:00",
+        "http_status": 200,
+        "bytes": 38478,
+        "finished_at_utc": "2026-12-06T21:34:25.265906+00:00",
+        "seconds": 0.391
       }
     ]
   },
   "collection_performed": true,
-  "source_requests_this_attempt": 2,
-  "execution_environment": "github_actions",
+  "source_requests_this_attempt": 48,
+  "execution_environment": "local",
   "journal": {
-    "path": "journal/2026-12/alcohol-47598024786-1-Alcohol.jsonl.gz",
-    "changes": 1,
-    "compressed_bytes": 504,
-    "sha256": "ea007a5259a19d690bbf7d32dc91d5dc8263ce4c263815cac038fae360c6f5bd"
+    "path": "journal/2026-12/alcohol-20261206T213250805582-1-Alcohol.jsonl.gz",
+    "changes": 394,
+    "compressed_bytes": 20165,
+    "sha256": "fbf3658c203905afac96776acc4066978fbf18147190bc3a64a99dd42b181aa4"
+  },
+  "publication": {
+    "execution_environment": "local",
+    "base_sha": "0b75b18977a68d3c8233976a608fce277a6d5647"
   }
 }
