@@ -1,0 +1,38 @@
+name: Walk forward on restored park history
+on:
+  schedule:
+    - cron: '39 16 * * 2'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      DISNEY_DISABLE_REMOTE_SYNC: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt lightgbm==4.7.0
+      - name: Rebuild complete history for offline evaluation
+        run: |
+          git fetch --depth=1 origin refs/heads/crowd-data
+          git worktree add --detach .data FETCH_HEAD
+          mkdir analysis
+          git -C .data rev-parse HEAD > analysis/source.txt
+          for park in disneyland disneysea; do
+            python history_store.py .data/$park.db analysis/$park.db
+          done
+          python walk_forward.py analysis
+      - uses: actions/upload-artifact@v4
+        with:
+          name: forecast-study
+          path: |
+            analysis/*-research.json
+            analysis/source.txt
+          retention-days: 30
