@@ -1261,6 +1261,7 @@ if display_mode == "ダッシュボード":
     else:
         forecast_value, issue_time = "未発行", "定期発行後に表示します"
     compact_card_grid([
+        ("大人1日券", f"{ticket_price:,}円" if ticket_price is not None else "未取得"),
         ("今日の確定予測混雑指数", forecast_value),
         ("予測の発行日時", issue_time),
     ])
@@ -1280,6 +1281,21 @@ if display_mode == "ダッシュボード":
             st.write("需要補正理由:", " / ".join(today_reasons))
 
 
+    import ride_decisions as decisions
+    starred = decisions.favorites(park,attraction_names(),False)
+    if starred:
+        favorites_today = all_df[all_df.Attraction.isin(starred)]
+        fav_prediction = calculate_waits(reliable.jst_date(),temperature,rain_mm,ticket_price,valid_all_df,starred) if park_open_now and len(valid_all_df) else pd.DataFrame()
+        decisions.cards(conn,park,favorites_today,fav_prediction,today_close_hour,park_open_now)
+    if live_available and st.toggle("主要施設の過去との比較"):
+        import visit_tools
+        comparison = decisions.compare_history(visit_tools.valid_history(db_path, revision, park), park,
+                        datetime.now(JST), valid_target_df.set_index("Attraction").Wait.to_dict())
+        st.write("同じ施設・同じ時間帯の平均待ち時間")
+        if comparison:
+            compact_card_grid(list(comparison.items()))
+        else:
+            st.info("比較できる営業日のデータが不足しています。")
     st.subheader("🎢 人気主要アトラクション")
 
     display_df = target_df.copy()
@@ -1613,7 +1629,15 @@ elif display_mode == "全アトラクション":
 
     st.subheader("🎡 全アトラクション待ち時間")
 
+    import ride_decisions as decisions
+    import visit_tools
+    starred = decisions.favorites(park,attraction_names(),True)
     all_display = all_df.copy()
+    if st.toggle("お気に入りのみ"):
+        all_display = all_display[all_display.Attraction.isin(starred)]
+    sort_method = st.radio("並べ替え", ["短い順","長い順","エリア"],horizontal=True)
+    only_open = st.toggle("営業中のみ")
+    declining = st.toggle("待ち時間が減少中")
     search = st.text_input('施設を検索（日本語・英語）')
     all_display['日本語名'] = all_display.Attraction.map(reliable.japanese_name)
     if search:
@@ -1629,8 +1653,12 @@ elif display_mode == "全アトラクション":
         ascending=[False, True]
     )
 
-    from measured_views import parallel as actual_parallel
-    actual_parallel(st,all_display,park,current=True)
+    preview = pd.DataFrame()
+    if park_open_now and len(valid_all_df) and len(all_display):
+        preview = calculate_waits(reliable.jst_date(), temperature, rain_mm, ticket_price, valid_all_df,
+                                   all_display.Attraction.tolist(),runtime_data.model_history(db_path, revision))
+    decisions.cards(conn,park,all_display,preview,today_close_hour,park_open_now,sort_method,only_open,declining)
+    visit_tools.heatmap(db_path,revision,park)
 
     st.subheader("📈 アトラクション別 履歴グラフ")
 
@@ -1833,6 +1861,10 @@ elif display_mode == 'アトラクション別予測':
                 if attraction_target_date == datetime.now(JST).date() else None
             )
             render_wait_chart(pred_df, selected_attraction, attraction_target_date, park, observed, show_actual=True)
+            if attraction_target_date == reliable.jst_date():
+                import ride_decisions as decisions
+                decisions.cards(conn,park,all_df[all_df.Attraction.eq(selected_attraction)],pred_df,
+                                today_close_hour,park_open_now)
             st.metric('このアトラクションの予測補正', round(get_feedback_error(prediction_history, selected_attraction), 1))
             reason_col = '理由' if '理由' in pred_df.columns else None
             used_fallback = bool(
@@ -2085,6 +2117,8 @@ elif display_mode == "DPA/PP予測":
 
 elif display_mode == "日付指定予測":
 
+    import visit_tools
+    visit_tools.calendar(conn,park,daily_weather,ticket_price_map)
     st.subheader("📆 日付・天気から予測")
 
     target_date, input_temperature, input_rain = date_conditions(park, datetime.now(JST).date(), temperature)
@@ -2210,6 +2244,12 @@ elif is_system:
         st.dataframe(rides_quality,width='stretch')
         st.download_button('施設・日・時間別の品質データを保存',__import__('json').dumps(quality,ensure_ascii=False,default=str),file_name=f'{park}-quality.json',mime='application/json')
     with st.expander('モデル継続比較・外部情報の鮮度',expanded=False):
+        import visit_tools
+        if st.toggle("保存済み予測の検証結果を表示"):
+            visit_tools.study(park)
+        from history_store import inventory
+        parts = list(inventory(conn))
+        st.write(f"圧縮履歴 {len(parts)}分割・{sum(p[3] for p in parts):,}件。以下の自動集計は同期済みDB内の範囲です。")
         model_report=continuous_evaluation.report(conn)
         st.write('採用モデルはlegacy-corrected-v1。比較用予測は発行時点の検証済み履歴だけで生成し、対象時間終了後に採点します。各時間に15分枠3個以上の実測が必要です。')
         st.write('比較予測の状態',model_report['counts'])
