@@ -175,6 +175,9 @@ def report(directory, now=None):
                 integrity=conn.execute("PRAGMA quick_check").fetchone()[0])
     journals = list((directory / "journal").rglob("*.gz"))
     output["storage"]["journals"] = dict(files=len(journals), bytes=sum(p.stat().st_size for p in journals))
+    for group in ("history","context-history"):
+        files = list((directory/group).rglob('*.gz'))
+        output["storage"][group] = dict(files=len(files),bytes=sum(p.stat().st_size for p in files))
     return output
 
 

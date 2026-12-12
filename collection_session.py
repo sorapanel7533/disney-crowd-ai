@@ -65,6 +65,8 @@ def run(directory,minutes=0,context=False,force=False,push=False,clock=None,slee
             'due_slot_utc':r.iso(due),'event':os.environ.get('COLLECTOR_EVENT','local'),
             'github_run_id':os.environ.get('GITHUB_RUN_ID'),'results':sample}
         results.append(record)
+        from collection_context import roll_attempts
+        roll_attempts(directory)
         with (directory/'collection-attempts.jsonl').open('a',encoding='utf-8') as f: f.write(json.dumps(record,ensure_ascii=False,default=str)+'\n')
         (directory/'last-run.json').write_text(json.dumps(record,ensure_ascii=False,indent=2,default=str),encoding='utf-8')
         if push:

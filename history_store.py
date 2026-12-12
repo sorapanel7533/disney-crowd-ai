@@ -123,11 +123,27 @@ def partition(path, *, limit=56*MIB, terminal_rows=12000):
                             continue
                         if stamp not in {c[1] for c in db.execute(f'PRAGMA table_info("{table}")')}:
                             continue
-                        where += f" AND {stamp}<datetime('now','-35 days')"
+                        old = f"datetime({stamp}) < datetime('now','-35 days')"
+                        if table=='wait_times' and path.stat().st_size >= 68*MIB:
+                            # Keep an operating-state observation per ride/quarter-hour
+                            # for monitoring, preferring a valid open reading. Never
+                            # thin the last eight days (pending evaluations).
+                            old = f"""({old} OR rowid IN (
+                                SELECT rid FROM (
+                                  SELECT rowid rid, row_number() OVER (
+                                    PARTITION BY park,ride_id,unixepoch(observed_at_utc)/900
+                                    ORDER BY is_open DESC,observed_at_utc,rowid) rn
+                                  FROM wait_times WHERE source='queue-times' AND quality='valid'
+                                  AND ride_id IS NOT NULL AND datetime(observed_at_utc)<datetime('now','-8 days')
+                                  AND unixepoch(fetched_at_utc)-unixepoch(observed_at_utc) BETWEEN -300 AND 1200
+                                ) WHERE rn>1))"""
+                        where += f" AND {old}"
                     before = db.execute(f'SELECT count(*) FROM "{table}"').fetchone()[0]
                     moved[table] = _move(db, path, table, where + f' AND {stamp} IS NOT NULL', ())
                     if before != moved[table] + db.execute(f'SELECT count(*) FROM "{table}"').fetchone()[0]:
                         raise ValueError("History row loss")
+            if not any(moved.values()) and path.stat().st_size < 80*MIB:
+                return {}
             db.execute("VACUUM")
             if db.execute("PRAGMA integrity_check").fetchall() != [('ok',)]:
                 raise ValueError("Compact DB failed validation")
