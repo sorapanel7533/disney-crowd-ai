@@ -35,6 +35,9 @@ def merge_snapshot(conn, path):
                 cols={row[1] for row in conn.execute(f'PRAGMA table_info("{table}")')}
                 for row in source.execute(f'SELECT * FROM "{table}"'):
                     record={key:row[key] for key in row.keys() if key in cols}
+                    if table == 'history_parts':
+                        conn.execute('INSERT OR IGNORE INTO history_parts VALUES (?,?,?,?,?)',tuple(row))
+                        continue
                     if table.startswith('alcohol_'):
                         from alcohol import TABLES
                         if table not in TABLES: raise ValueError('Unknown alcohol table')

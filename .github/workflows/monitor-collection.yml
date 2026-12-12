@@ -35,6 +35,7 @@ jobs:
           path: |
             .data/disneyland.db
             .data/disneysea.db
+            .data/history/**
             collection-health.json
           retention-days: 30
           include-hidden-files: true

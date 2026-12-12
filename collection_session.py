@@ -5,6 +5,7 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import sqlite3
 import time
 import collector
 import reliability as r
@@ -24,6 +25,11 @@ def persist(directory):
         return subprocess.run(['git','-C',str(directory),*args],check=True,capture_output=True,text=True)
     git('config','user.name','github-actions[bot]')
     git('config','user.email','41898282+github-actions[bot]@users.noreply.github.com')
+    from history_store import partition
+    for name in ("disneyland.db", "disneysea.db"):
+        moved = partition(directory/name)
+        if moved:
+            print(name, "verified history parts", moved)
     git('add','--all')
     if not git('diff','--cached','--name-only').stdout.strip(): return False
     git('commit','-m','Record current observations, evaluations and operational evidence')
@@ -63,7 +69,7 @@ def run(directory,minutes=0,context=False,force=False,push=False,clock=None,slee
         if push:
             try:
                 attempts = persist(directory)
-            except (RuntimeError, subprocess.CalledProcessError):
+            except (RuntimeError, subprocess.CalledProcessError, OSError, ValueError, sqlite3.Error):
                 persist_failed = True
                 record["persistence"] = "failed"
             else:
