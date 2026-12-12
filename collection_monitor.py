@@ -132,6 +132,7 @@ def summarize(conn, park, now=None, days=30):
         summary.update(slots=len(slots), observed=found, missing=len(slots) - found,
                        occupancy=found / len(slots) if slots else None, longest_gap_minutes=longest)
 
+    summaries.append(window("14日間", day - pd.Timedelta(days=13)))
     forecasts = conn.execute(
         """SELECT target_date, generated_at_utc, forecast_kind, actual_crowd_index
            FROM daily_crowd_predictions WHERE forecast_kind='21:00' AND model_version=?
@@ -162,7 +163,13 @@ def report(directory, now=None):
     for park, name in PARK_FILES.items():
         path = directory / name
         with sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True) as conn:
+            from history_store import inventory, part_path, digest
+            parts = list(inventory(conn))
+            for key, table, month, n, size in parts:
+                if digest(part_path(path, key).read_bytes()) != key:
+                    raise ValueError("Archive integrity error")
             output["parks"][park] = summarize(conn, park, current)
+            output["parks"][park]["archive_rows"] = sum(row[3] for row in parts)
             output["storage"][name] = dict(bytes=path.stat().st_size,
                 approaching_git_limit=path.stat().st_size >= GIT_WARNING_BYTES,
                 integrity=conn.execute("PRAGMA quick_check").fetchone()[0])

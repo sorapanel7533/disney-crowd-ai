@@ -16,6 +16,8 @@ def migrate(conn):
             park TEXT,attraction TEXT,target_at_utc TEXT,model_version TEXT,predicted REAL,actual REAL,error REAL,
             evaluated_at_utc TEXT,status TEXT,cohort TEXT)''')
         conn.execute('CREATE INDEX IF NOT EXISTS model_pending ON model_predictions(status,target_at_utc)')
+        from history_store import SCHEMA
+        conn.execute(SCHEMA)
 
 
 def issue(conn,history,settings,park,now=None):
