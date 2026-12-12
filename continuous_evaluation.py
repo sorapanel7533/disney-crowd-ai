@@ -58,17 +58,30 @@ def evaluate(conn,history,now=None):
     if df.empty: return 0
     valid=df[df.eligible].copy(); count=0
     pending=pd.read_sql_query("SELECT * FROM model_predictions WHERE status='pending'",conn)
+    # Group once per ride-hour instead of scanning all observations per model and issue.
+    if not valid.empty:
+        valid['hour_utc'] = valid.stamp.dt.floor("h")
+        slots = valid.groupby(["park","attraction","hour_utc","slot"]).wait_time.mean()
+        hourly = slots.groupby(level=[0,1,2]).agg(["mean","size"])
+        scores = hourly.loc[hourly["size"].ge(3), "mean"].to_dict()
+    else:
+        scores = {}
     with conn:
         for row in pending.to_dict('records'):
             target=r.utc(row['target_at_utc'])
             if target+pd.Timedelta(hours=1)>now: continue
-            found=valid[(valid.park==row['park'])&(valid.attraction==row['attraction'])&valid.stamp.between(target,target+pd.Timedelta(hours=1),inclusive='left')]
+            actual = scores.get((row['park'],row['attraction'],target))
+            if target != target.floor("h"):
+                found = valid[(valid.park==row['park']) & (valid.attraction==row['attraction']) &
+                              valid.stamp.between(target,target+pd.Timedelta(hours=1),inclusive='left')]
+                if found.slot.nunique() >= 3:
+                    actual = found.groupby('slot').wait_time.mean().mean()
             # Repeated five-minute records cannot create artificial coverage.
-            if found.slot.nunique()<3:
+            if actual is None:
                 if target+pd.Timedelta(days=7)<now:
                     conn.execute("UPDATE model_predictions SET status='insufficient_actual' WHERE prediction_key=?",(row['prediction_key'],))
                 continue
-            actual=float(found.groupby('slot').wait_time.mean().mean())
+            actual=float(actual)
             conn.execute("UPDATE model_predictions SET actual=?,error=?,status='evaluated',evaluated_at_utc=? WHERE prediction_key=? AND status='pending'",
                 (actual,row['predicted']-actual,r.iso(now),row['prediction_key']))
             count+=1
