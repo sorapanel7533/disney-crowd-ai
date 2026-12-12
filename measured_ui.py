@@ -67,7 +67,17 @@ def analytics(st,db,park):
     fig,ax=plt.subplots();ax.scatter(f.displayed_wait,f.actual_wait,label='Submitted actual')
     hi=max(float(f.displayed_wait.max()),float(f.actual_wait.max()),1);ax.plot([0,hi],[0,hi],'--',label='Actual = displayed')
     ax.set(xlabel='Displayed minutes',ylabel='Actual minutes');ax.legend();st.pyplot(fig);plt.close(fig)
-    st.dataframe(f.groupby('band',observed=True).deviation.agg(['count','mean','median']).reset_index(),hide_index=True)
+    group = st.selectbox("乖離を比較",['表示待ち時間帯','施設','曜日','時間帯'])
+    dimension = {'表示待ち時間帯':'band','施設':'attraction','曜日':'weekday','時間帯':'hour'}[group]
+    by_group = f.groupby(dimension,observed=True).deviation.agg(['count','mean','median']).reset_index()
+    if dimension=='weekday':
+        by_group[dimension] = by_group[dimension].map(lambda i:"月火水木金土日"[int(i)])
+    if dimension=='attraction':
+        by_group[dimension] = by_group[dimension].map(r.japanese_name)
+    if dimension=='band':
+        by_group[dimension] = by_group[dimension].map(lambda i:['0〜15','16〜30','31〜45','46〜60','61〜90','91〜120','121以上'][int(i)])
+    st.dataframe(by_group.rename(columns={dimension:group,'count':'件数','mean':'平均差（分）','median':'中央値（分）'}),
+                 hide_index=True,width='stretch')
     st.line_chart(f.groupby('date').deviation.agg(['mean','median']))
     st.subheader('施設別の時間推移')
     if selected=='すべて':st.write('施設を1つ選ぶと時間推移を表示します。');return
@@ -89,6 +99,8 @@ def show_record(st, row):
     st.write(f"開始　{clock_label(row['started_at'])}（日本時間）")
     wait = row['displayed_wait']
     st.write('開始時の表示待ち時間　' + (f'{wait:g}分' if wait is not None else '取得できませんでした'))
+    if row.get('estimate_at_start'):
+        st.write(f"開始時の推定実測　{row['estimate_at_start']['estimate']:.1f}分（暫定）")
     if row['boarded_at'] is None:
         return
     st.write(f"乗車　{clock_label(row['boarded_at'])}（日本時間）")
