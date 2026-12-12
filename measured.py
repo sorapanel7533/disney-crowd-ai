@@ -132,6 +132,7 @@ def save(db,row,now=None):
             if any(existing.get(k)!=row.get(k) for k in fields):raise ValueError('この記録IDは保存済みです。再取得して内容を確認してください。')
             return existing
         row=dict(row);flags=[]
+        row.pop('estimate_at_start',None)
         if pd.isna(r.utc(row['started_at'])) or r.utc(row['started_at']) > r.utc(now):
             raise ValueError('開始日時を確認してください')
         if row['actual_wait'] is not None:
@@ -155,6 +156,16 @@ def save(db,row,now=None):
         row['quality_flags']=flags
         row['status']='draft' if row['actual_wait'] is None else 'quarantined' if flags else 'pending'
         row['quality']='needs_review' if flags else 'unreviewed'
+        # Freeze a prospective estimate with its submission. Never infer a past
+        # issuance for manual entries, drafts without a display, or late retries.
+        if (not flags and row['status']=='draft' and row['displayed_wait'] is not None
+                and not row['is_test'] and r.utc(now)-r.utc(row['started_at'])<=LIVE_CAPTURE_WINDOW):
+            training = frame(db,as_of=row['started_at'])
+            prediction = estimate(training,row['park'],row['ride_id'],row['displayed_wait'],
+                                  row['started_at'],as_of=row['started_at'])
+            if prediction['estimate'] is not None:
+                row['estimate_at_start'] = dict(version=prediction['version'],issued_at=now,
+                    estimate=prediction['estimate'],displayed=row['displayed_wait'],cutoff=row['started_at'])
         db.execute('INSERT INTO measurements VALUES (?,?)',(row['id'],json.dumps(row,ensure_ascii=False)))
         audit(db,row,None,'submit',now)
     return row

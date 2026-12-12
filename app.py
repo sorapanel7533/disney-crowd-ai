@@ -1921,10 +1921,19 @@ elif display_mode == "回り方プランナー":
         max_value=datetime.now(JST).date() + timedelta(days=30),
         key="route_planner_date"
     )
-    time_labels = [slot["TimeLabel"] for slot in build_time_slots(9, 21, 15)]
-    start_label = st.selectbox("開始時刻", time_labels[:-4], index=0, key="route_start")
-    end_options = [label for label in time_labels if label > start_label] + ["21:00"]
-    end_label = st.selectbox("終了時刻", end_options, index=min(len(end_options) - 1, 8), key="route_end")
+    import routing
+    import planner_inputs
+    if not hasattr(routing, "walk"):
+        importlib.reload(routing)
+    opens,closes,hours_source = _utils.get_today_park_hours(park_hours_df,park,planner_date)
+    time_labels = [routing.label(m) for m in range(round(opens*60),round(closes*60),15)]
+    if not time_labels:
+        st.info("営業時間が確認できません。")
+        st.stop()
+    start_label = st.selectbox("開始時刻", time_labels, key="route_start")
+    end_options = [v for v in time_labels if v > start_label] + [routing.label(closes*60)]
+    end_label = st.selectbox("終了時刻", end_options, index=min(len(end_options)-1,8),key="route_end")
+    st.write(hours_source)
 
     live_choices = set(all_df["Attraction"].dropna().astype(str).tolist()) if "Attraction" in all_df.columns else set()
     history_choices = set(runtime_data.history_names(db_path, revision, park))
@@ -1937,7 +1946,12 @@ elif display_mode == "回り方プランナー":
         key="route_attractions"
     )
 
+    start_minute,selected_route_attractions,constraints = planner_inputs.options(
+        conn,park,planner_date,selected_route_attractions,start_label,end_label)
     if st.button("プランを作成", type="primary", width="stretch"):
+        if start_minute>=routing.minutes(end_label) or not selected_route_attractions:
+            st.info("残りの施設と終了時刻を確認してください。")
+            st.stop()
         planner_temperature, planner_rain, _ = get_forecast_weather_for_date(
             daily_weather,
             planner_date,
@@ -1946,17 +1960,32 @@ elif display_mode == "回り方プランナー":
         )
         full_history = runtime_data.model_history(db_path, revision)
         planner_pred_df = calculate_waits(
-            planner_date, planner_temperature, planner_rain, ticket_price,
+            planner_date, planner_temperature, planner_rain, ticket_price_map.get(planner_date),
             valid_all_df if planner_date == datetime.now(JST).date() else None,
             selected_route_attractions, full_history,
         )
-        route_df, route_meta = build_optimal_route_plan(
-            planner_pred_df,
-            selected_route_attractions,
-            start_label,
-            end_label, park=park,
-            closed_attractions=all_df[all_df.Open.eq(False)].Attraction.tolist() if planner_date == datetime.now(JST).date() and park_open_now and not fetch_error else []
-        )
+        closed = []
+        if planner_date==reliable.jst_date() and park_open_now and not fetch_error and len(all_df):
+            stamps = pd.to_datetime(all_df.UpdatedUTC,utc=True,errors="coerce",format="mixed")
+            age = (reliable.utc()-stamps).dt.total_seconds()
+            closed = all_df.loc[all_df.Open.eq(False)&age.between(0,1200),'Attraction'].tolist()
+        try:
+            route_df,route_meta = routing.optimize(planner_pred_df,selected_route_attractions,start_minute,end_label,
+                lambda a:_utils.classify_attraction_area(a,park),closed,**constraints)
+        except ValueError:
+            st.warning("固定予定の重なりと開始・終了時刻を確認してください。")
+            st.stop()
+        if route_meta['saved_wait'] is not None:
+            delta = route_meta['saved_wait']
+            st.write(f"選択順なら待ち時間は約{route_meta['baseline_wait']:.0f}分。変更で約{abs(delta):.0f}分"+("短縮" if delta>=0 else "増加"))
+        else:
+            st.write("選択順と体験できる施設が異なるため短縮時間は比較できません。")
+        for left,right,title in sorted(constraints['blocks']):
+            st.write(f"{routing.label(left)}〜{routing.label(right)}　{title}")
+        if len(route_df):
+            plan = route_df.copy()
+            plan['施設'] = plan.Attraction.map(reliable.japanese_name)
+            st.dataframe(plan[['施設','入列','終了時刻','利用','移動（推定分）']],hide_index=True,width='stretch')
         compact_card_grid([
             ("合計予測待ち時間", f"{route_meta['total_wait']:.0f}分"),
             ("予想終了時刻", route_meta["end_time"]),
@@ -1979,7 +2008,13 @@ elif display_mode == "DPA/PP予測":
     st.info('40周年記念プライオリティパスは2026年8月31日に終了しました。現在のPP予測は提供しません。')
     st.write('DPAの現在の販売状況は、東京ディズニーリゾート・アプリで確認してください。')
 
-    st.subheader("外部サイトからDPA売切れ時刻を取得")
+    if st.toggle("過去30日間の販売記録を確認"):
+        import dpa_review
+        evidence = dpa_review.summarize(dpa_sellout_history,park,reliable.jst_date())
+        evidence["施設"] = evidence["施設"].map(reliable.japanese_name)
+        st.dataframe(evidence,hide_index=True,width="stretch")
+        st.write("販売終了を観測できなかった日の在庫は不明です。同じ曜日の終了記録が3日以上ある場合だけ中央値を表示します。")
+    st.subheader("DPAの取得記録")
 
 
     if dpa_auto_fetch_result["status"] == "success":
@@ -1989,7 +2024,7 @@ elif display_mode == "DPA/PP予測":
         )
     elif dpa_auto_fetch_result["status"] == "skipped":
         st.info(
-            f"DPA自動取得: 今日はすでに確認済みです。"
+            f"DPA履歴を参照しています。"
             f"{dpa_auto_fetch_result['message']}"
         )
     else:
