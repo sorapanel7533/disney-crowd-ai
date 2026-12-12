@@ -147,7 +147,12 @@ def collect(destination, force=False, context=False, scheduled=False, hourly=Fal
                                 operations.source_check(conn,park,'ticket_price',check[1],check[2],check[3],source_url,observed_at=fetched_at.isoformat())
                     context_checks(conn,park)
                     result['shadow_evaluated']=evaluation.evaluate(conn,history)
-                    result['shadow_issued']=evaluation.issue(conn,history,settings,park)
+                    # 21 JST is a separate next-day task, even after the park closes.
+                    # Intraday comparisons need fresh observations, not an empty maintenance tick.
+                    fresh = result.get('open_positive',0) + result.get('open_zero',0)
+                    result['shadow_issued'] = evaluation.issue(conn,history,settings,park) if (
+                        now.hour == 21 or (fresh and count and 8 <= now.hour < 19)
+                    ) else 0
                     if not scheduled:
                         reports[park]={'quality':coverage(history,park,settings['rides']),'evaluation':evaluation.report(conn),'sources':operations.freshness(conn)}
                 if fetch_due and result['observation_status'] == 'success' and count:

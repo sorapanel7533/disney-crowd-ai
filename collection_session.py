@@ -57,7 +57,8 @@ def run(directory,minutes=0,context=False,force=False,push=False,clock=None,slee
             kwargs = {"force": force and index == 0, "context": context and index == 0}
             if scheduled:
                 kwargs["scheduled"] = True
-                kwargs["hourly"] = hourly
+                kwargs["hourly"] = (hourly and index == 0) or (index > 0 and local.hour != last_hour)
+            last_hour = local.hour
             sample = collector.collect(directory, **kwargs)
         except Exception as exc: sample=[{'status':'failed','failure_class':'db_or_processing','message':type(exc).__name__}]
         stamp=r.iso(clock());record={'sample':index,'started_at_utc':r.iso(now),'finished_at_utc':stamp,
@@ -89,7 +90,11 @@ def run(directory,minutes=0,context=False,force=False,push=False,clock=None,slee
                         persist_failed = True
         index+=1
         if not minutes or not 8<=local.hour<22: break
-        following=next_slot(clock())
+        if scheduled:
+            from pandas import Timedelta
+            following = max(now + Timedelta(seconds=315), clock() + Timedelta(seconds=10))
+        else:
+            following=next_slot(clock())
         if following>=deadline: break
         # A bounded job sleep (not a Windows service), next sample uses its actual time.
         while clock()<following:
