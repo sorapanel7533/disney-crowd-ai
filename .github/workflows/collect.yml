@@ -66,6 +66,7 @@ jobs:
             .data/disneyland.db
             .data/disneysea.db
             .data/history/**
+            .data/context-history/**
             .data/collection-attempts.jsonl
             .data/last-run.json
             .data/journal/**/${{ github.run_id }}-*.jsonl.gz

@@ -192,7 +192,9 @@ if __name__ == '__main__':
     root = Path(sys.argv[1])
     for park,name in PARK_FILES.items():
         with closing(sqlite3.connect((root/name).resolve().as_uri()+'?mode=ro&immutable=1',uri=True)) as db:
+            from index_study import compare
             out = issued(db)
+            out['index_comparison'] = compare(db,park)
             out['research'] = experiment(db,park)
             print(park, {k:round(v['MAE'],2) for k,v in out['research'].get('overall',{}).items()},flush=True)
             (root/(park+'-research.json')).write_text(json.dumps(out,ensure_ascii=False,allow_nan=False,

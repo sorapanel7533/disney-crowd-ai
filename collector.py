@@ -173,7 +173,11 @@ def collect(destination, force=False, context=False, scheduled=False, hourly=Fal
                 tables = None if maintenance or admin_payload else {
                     "wait_times", "collection_runs", "operation_runs", "show_wait_context",
                 }
-                try: result['journal']=write_delta(before,conn,destination,park,run_id,tables=tables)
+                try:
+                    result['journal']=write_delta(before,conn,destination,park,run_id,tables=tables)
+                    if maintenance:
+                        from collection_context import revisions
+                        result['context_part']=revisions(before,conn,destination,park,run_id,weather[4] if weather else None)
                 finally: before.close()
                 conn.execute('PRAGMA wal_checkpoint(TRUNCATE)'); conn.close()
         results.append(result)
