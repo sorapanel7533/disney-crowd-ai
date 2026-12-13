@@ -1,20 +1,56 @@
 {
   "sample": 0,
-  "started_at_utc": "2026-12-13T19:34:24.001663+00:00",
-  "finished_at_utc": "2026-12-13T19:34:24.018128+00:00",
-  "due_slot_utc": "2026-12-13T19:22:00+00:00",
+  "started_at_utc": "2026-12-13T23:43:32.523734+00:00",
+  "finished_at_utc": "2026-12-13T23:45:25.037316+00:00",
+  "due_slot_utc": "2026-12-13T23:37:00+00:00",
   "event": "schedule",
-  "github_run_id": "49153982667",
+  "github_run_id": "49180391700",
   "results": [
     {
       "park": "DisneySea",
-      "status": "skipped",
-      "reason": "outside cadence or recently captured"
+      "status": "success",
+      "observation_status": "success",
+      "received": 33,
+      "inserted": 33,
+      "observed_at": "2026-12-13T23:41:22+00:00",
+      "open_positive": 0,
+      "open_zero": 0,
+      "closed": 33,
+      "source_stale": 0,
+      "evaluated_predictions": 10,
+      "shadow_evaluated": 0,
+      "shadow_issued": 0,
+      "duration_seconds": 54.67,
+      "journal": {
+        "path": "journal/2026-12/49180391700-1-s000-DisneySea.jsonl.gz",
+        "changes": 494,
+        "compressed_bytes": 11568,
+        "sha256": "ffa73382d0eeff8380b356811219ff7eea6bc3cdfe08e75e0dd83155cfe3d8d9"
+      },
+      "context_part": "context-history/DisneySea/77916b525ab018870abe4f91cef20ef625001e282eb9754d8c2d9ce7cc93feab.gz"
     },
     {
       "park": "Disneyland",
-      "status": "skipped",
-      "reason": "outside cadence or recently captured"
+      "status": "success",
+      "observation_status": "success",
+      "received": 37,
+      "inserted": 37,
+      "observed_at": "2026-12-13T23:41:12+00:00",
+      "open_positive": 0,
+      "open_zero": 0,
+      "closed": 37,
+      "source_stale": 0,
+      "evaluated_predictions": 10,
+      "shadow_evaluated": 0,
+      "shadow_issued": 0,
+      "duration_seconds": 54.835,
+      "journal": {
+        "path": "journal/2026-12/49180391700-1-s000-Disneyland.jsonl.gz",
+        "changes": 496,
+        "compressed_bytes": 11588,
+        "sha256": "8aa7c94302ab0e1e108858756756dc1f911ea98bcf53f66edf512bf245d1fde7"
+      },
+      "context_part": "context-history/Disneyland/ccfa1e8c5d55294f3920428e87fad7d56db0137a771e673b4eafbbc7be7411fa.gz"
     }
   ]
 }
