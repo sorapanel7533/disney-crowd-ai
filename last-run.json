@@ -1,7 +1,7 @@
 {
-  "sample": 16,
-  "started_at_utc": "2026-12-14T01:09:26.863833+00:00",
-  "finished_at_utc": "2026-12-14T01:09:28.066451+00:00",
+  "sample": 17,
+  "started_at_utc": "2026-12-14T01:14:41.864014+00:00",
+  "finished_at_utc": "2026-12-14T01:14:44.345727+00:00",
   "due_slot_utc": "2026-12-14T01:07:00+00:00",
   "event": "schedule",
   "github_run_id": "49180391700",
@@ -12,23 +12,37 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-14T01:06:14+00:00",
+      "observed_at": "2026-12-14T01:11:09+00:00",
       "open_positive": 23,
       "open_zero": 2,
       "closed": 8,
       "source_stale": 0,
-      "duration_seconds": 0.456,
+      "duration_seconds": 0.488,
       "journal": {
-        "path": "journal/2026-12/49180391700-1-s016-DisneySea.jsonl.gz",
+        "path": "journal/2026-12/49180391700-1-s017-DisneySea.jsonl.gz",
         "changes": 45,
-        "compressed_bytes": 1950,
-        "sha256": "e9d86ef8ef493376c226a352a7abf46e2ff89861b2336dc5670de2539fd56103"
+        "compressed_bytes": 1954,
+        "sha256": "a65af1d3b3e10f4f325d02524b2c56e261b8700c904d7f439f19ac09843ed195"
       }
     },
     {
       "park": "Disneyland",
-      "status": "skipped",
-      "reason": "outside cadence or recently captured"
+      "status": "success",
+      "observation_status": "success",
+      "received": 37,
+      "inserted": 37,
+      "observed_at": "2026-12-14T01:11:09+00:00",
+      "open_positive": 32,
+      "open_zero": 2,
+      "closed": 3,
+      "source_stale": 0,
+      "duration_seconds": 0.387,
+      "journal": {
+        "path": "journal/2026-12/49180391700-1-s017-Disneyland.jsonl.gz",
+        "changes": 51,
+        "compressed_bytes": 2089,
+        "sha256": "64e3899f4ef7fccf97f917cecd50d1fae60404790c5679f376f3117ebf6c4282"
+      }
     }
   ]
 }
