@@ -1,8 +1,8 @@
 {
-  "sample": 3,
-  "started_at_utc": "2026-12-17T03:33:55.332179+00:00",
-  "finished_at_utc": "2026-12-17T03:33:58.367912+00:00",
-  "due_slot_utc": "2026-12-17T03:22:00+00:00",
+  "sample": 4,
+  "started_at_utc": "2026-12-17T03:39:10.332379+00:00",
+  "finished_at_utc": "2026-12-17T03:39:13.146080+00:00",
+  "due_slot_utc": "2026-12-17T03:37:00+00:00",
   "event": "schedule",
   "github_run_id": "49966358277",
   "results": [
@@ -12,17 +12,17 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-17T03:31:13+00:00",
+      "observed_at": "2026-12-17T03:36:22+00:00",
       "open_positive": 28,
       "open_zero": 2,
       "closed": 3,
       "source_stale": 0,
-      "duration_seconds": 0.71,
+      "duration_seconds": 0.527,
       "journal": {
-        "path": "journal/2026-12/49966358277-1-s003-DisneySea.jsonl.gz",
+        "path": "journal/2026-12/49966358277-1-s004-DisneySea.jsonl.gz",
         "changes": 47,
         "compressed_bytes": 1989,
-        "sha256": "20115ff9c9e265a5bfe7c5d6416d5265b18b9f381509a58b035b5e6cb104e3d7"
+        "sha256": "c0429f3d9d0b5af2a4449c97a5e898174795b289bf28140847b375bef809384b"
       }
     },
     {
@@ -31,17 +31,17 @@
       "observation_status": "success",
       "received": 37,
       "inserted": 37,
-      "observed_at": "2026-12-17T03:31:08+00:00",
+      "observed_at": "2026-12-17T03:36:14+00:00",
       "open_positive": 32,
       "open_zero": 2,
       "closed": 3,
       "source_stale": 0,
-      "duration_seconds": 0.493,
+      "duration_seconds": 0.491,
       "journal": {
-        "path": "journal/2026-12/49966358277-1-s003-Disneyland.jsonl.gz",
+        "path": "journal/2026-12/49966358277-1-s004-Disneyland.jsonl.gz",
         "changes": 56,
-        "compressed_bytes": 2131,
-        "sha256": "a40469081625524036ef524f50c67e0b90b21fe311bc00c57c500f25f0d7327a"
+        "compressed_bytes": 2132,
+        "sha256": "abf0e749e99a3860044e71fe0604eaa950e64d0a09e837224bf6ead7d03867ce"
       }
     }
   ]
