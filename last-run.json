@@ -1,8 +1,8 @@
 {
-  "sample": 15,
-  "started_at_utc": "2026-12-18T10:02:18.010034+00:00",
-  "finished_at_utc": "2026-12-18T10:02:29.364812+00:00",
-  "due_slot_utc": "2026-12-18T09:52:00+00:00",
+  "sample": 16,
+  "started_at_utc": "2026-12-18T10:07:33.010293+00:00",
+  "finished_at_utc": "2026-12-18T10:07:36.102311+00:00",
+  "due_slot_utc": "2026-12-18T10:07:00+00:00",
   "event": "schedule",
   "github_run_id": "50258895468",
   "results": [
@@ -12,22 +12,18 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-18T10:01:30+00:00",
+      "observed_at": "2026-12-18T10:06:20+00:00",
       "open_positive": 23,
       "open_zero": 2,
       "closed": 8,
       "source_stale": 0,
-      "evaluated_predictions": 40,
-      "shadow_evaluated": 125,
-      "shadow_issued": 0,
-      "duration_seconds": 3.744,
+      "duration_seconds": 0.545,
       "journal": {
-        "path": "journal/2026-12/50258895468-1-s015-DisneySea.jsonl.gz",
-        "changes": 399,
-        "compressed_bytes": 19351,
-        "sha256": "86a835f0b14820e79dffc4b5a5f6504a943ddcf89e82fa75b26b9e8f4c00eff5"
-      },
-      "context_part": "context-history/DisneySea/75a41e01fdc5711865b9923dc17ab48555768666544bba5bcbc18d050a360301.gz"
+        "path": "journal/2026-12/50258895468-1-s016-DisneySea.jsonl.gz",
+        "changes": 42,
+        "compressed_bytes": 1965,
+        "sha256": "e8db1db16043c1119bdc0d67864cf983cc3d901e6c422076eb4a294814a86204"
+      }
     },
     {
       "park": "Disneyland",
@@ -35,22 +31,18 @@
       "observation_status": "success",
       "received": 37,
       "inserted": 37,
-      "observed_at": "2026-12-18T10:01:23+00:00",
-      "open_positive": 30,
+      "observed_at": "2026-12-18T10:06:20+00:00",
+      "open_positive": 29,
       "open_zero": 2,
-      "closed": 5,
+      "closed": 6,
       "source_stale": 0,
-      "evaluated_predictions": 40,
-      "shadow_evaluated": 160,
-      "shadow_issued": 0,
-      "duration_seconds": 3.708,
+      "duration_seconds": 0.558,
       "journal": {
-        "path": "journal/2026-12/50258895468-1-s015-Disneyland.jsonl.gz",
-        "changes": 443,
-        "compressed_bytes": 21485,
-        "sha256": "7d3bc765237fa608930b74e00ddd93a322e3754f43623b0951201e18c5e9f035"
-      },
-      "context_part": "context-history/Disneyland/aa7ccd1e402ae7862521c365f85f85faf69f62f45062f3d7b531f656dbd364eb.gz"
+        "path": "journal/2026-12/50258895468-1-s016-Disneyland.jsonl.gz",
+        "changes": 46,
+        "compressed_bytes": 2099,
+        "sha256": "8a94ccc2aa9d233d989ef8c67b14021d2c1fd776bc19b917e309f5eea3a42fe5"
+      }
     }
   ]
 }
