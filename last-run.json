@@ -1,7 +1,7 @@
 {
-  "sample": 2,
-  "started_at_utc": "2026-12-20T05:00:18.502986+00:00",
-  "finished_at_utc": "2026-12-20T05:05:28.475317+00:00",
+  "sample": 3,
+  "started_at_utc": "2026-12-20T05:05:47.679994+00:00",
+  "finished_at_utc": "2026-12-20T05:05:49.030722+00:00",
   "due_slot_utc": "2026-12-20T04:52:00+00:00",
   "event": "schedule",
   "github_run_id": "50582536645",
@@ -12,45 +12,23 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-20T04:56:11+00:00",
-      "open_positive": 25,
+      "observed_at": "2026-12-20T05:01:24+00:00",
+      "open_positive": 24,
       "open_zero": 2,
-      "closed": 6,
+      "closed": 7,
       "source_stale": 0,
-      "evaluated_predictions": 8,
-      "shadow_evaluated": 0,
-      "shadow_issued": 340,
-      "duration_seconds": 140.012,
+      "duration_seconds": 0.388,
       "journal": {
-        "path": "journal/2026-12/50582536645-1-s002-DisneySea.jsonl.gz",
-        "changes": 437,
-        "compressed_bytes": 22207,
-        "sha256": "2517eb4464b5f9e17f8109aa4d92e0022dcdbeb8d61a5c69528f314701f4f5ce"
-      },
-      "context_part": null
+        "path": "journal/2026-12/50582536645-1-s003-DisneySea.jsonl.gz",
+        "changes": 47,
+        "compressed_bytes": 2014,
+        "sha256": "d768ab00739f1931c3ffc4c0910cf900c0a421e1a3bfa6d0de5f9ef3fb7a7666"
+      }
     },
     {
       "park": "Disneyland",
-      "status": "success",
-      "observation_status": "success",
-      "received": 37,
-      "inserted": 37,
-      "observed_at": "2026-12-20T05:01:18+00:00",
-      "open_positive": 32,
-      "open_zero": 2,
-      "closed": 3,
-      "source_stale": 0,
-      "evaluated_predictions": 10,
-      "shadow_evaluated": 0,
-      "shadow_issued": 350,
-      "duration_seconds": 166.017,
-      "journal": {
-        "path": "journal/2026-12/50582536645-1-s002-Disneyland.jsonl.gz",
-        "changes": 418,
-        "compressed_bytes": 21253,
-        "sha256": "036f2b52b1ca5f1ee72c1a2c0d51e4b20960cd6af79de35e90d00cc2ed21f8fb"
-      },
-      "context_part": null
+      "status": "skipped",
+      "reason": "outside cadence or recently captured"
     }
   ]
 }
