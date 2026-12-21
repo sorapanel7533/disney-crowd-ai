@@ -1,7 +1,7 @@
 {
-  "sample": 0,
-  "started_at_utc": "2026-12-21T02:11:37.538491+00:00",
-  "finished_at_utc": "2026-12-21T02:11:41.392961+00:00",
+  "sample": 1,
+  "started_at_utc": "2026-12-21T02:16:52.538670+00:00",
+  "finished_at_utc": "2026-12-21T02:16:56.277370+00:00",
   "due_slot_utc": "2026-12-21T02:07:00+00:00",
   "event": "schedule",
   "github_run_id": "50712442786",
@@ -12,17 +12,17 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-21T02:06:28+00:00",
-      "open_positive": 23,
+      "observed_at": "2026-12-21T02:16:20+00:00",
+      "open_positive": 24,
       "open_zero": 2,
-      "closed": 8,
+      "closed": 7,
       "source_stale": 0,
-      "duration_seconds": 0.484,
+      "duration_seconds": 0.446,
       "journal": {
-        "path": "journal/2026-12/50712442786-1-s000-DisneySea.jsonl.gz",
+        "path": "journal/2026-12/50712442786-1-s001-DisneySea.jsonl.gz",
         "changes": 46,
-        "compressed_bytes": 1984,
-        "sha256": "4be5c765e3c37e883c309245921ea63ea7f76ed8871cfdf818458f85dba2072c"
+        "compressed_bytes": 1975,
+        "sha256": "e4bbb10839867be2b0826c46bda8deac3bcd98fec8761cd9da80f7281bca31e7"
       }
     },
     {
@@ -31,17 +31,17 @@
       "observation_status": "success",
       "received": 37,
       "inserted": 37,
-      "observed_at": "2026-12-21T02:06:19+00:00",
+      "observed_at": "2026-12-21T02:11:10+00:00",
       "open_positive": 31,
       "open_zero": 2,
       "closed": 4,
       "source_stale": 0,
-      "duration_seconds": 0.401,
+      "duration_seconds": 0.387,
       "journal": {
-        "path": "journal/2026-12/50712442786-1-s000-Disneyland.jsonl.gz",
+        "path": "journal/2026-12/50712442786-1-s001-Disneyland.jsonl.gz",
         "changes": 54,
-        "compressed_bytes": 2112,
-        "sha256": "bf5cc3d73a92c0fed7e6c07ae06e37c039d80ad188da0d49e1fd15525f0fc21c"
+        "compressed_bytes": 2109,
+        "sha256": "076b152619976d47e1718c368fb67f89188fae7644b2388881d35ae494507536"
       }
     }
   ]
