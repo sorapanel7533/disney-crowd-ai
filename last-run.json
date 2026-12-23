@@ -1,8 +1,8 @@
 {
-  "sample": 10,
-  "started_at_utc": "2026-12-23T11:20:18.300997+00:00",
-  "finished_at_utc": "2026-12-23T11:20:22.475969+00:00",
-  "due_slot_utc": "2026-12-23T11:07:00+00:00",
+  "sample": 11,
+  "started_at_utc": "2026-12-23T11:25:33.301176+00:00",
+  "finished_at_utc": "2026-12-23T11:25:37.173465+00:00",
+  "due_slot_utc": "2026-12-23T11:22:00+00:00",
   "event": "schedule",
   "github_run_id": "51309296679",
   "results": [
@@ -12,17 +12,17 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-23T11:16:29+00:00",
-      "open_positive": 19,
-      "open_zero": 7,
+      "observed_at": "2026-12-23T11:21:27+00:00",
+      "open_positive": 18,
+      "open_zero": 8,
       "closed": 7,
       "source_stale": 0,
-      "duration_seconds": 0.617,
+      "duration_seconds": 0.592,
       "journal": {
-        "path": "journal/2026-12/51309296679-1-s010-DisneySea.jsonl.gz",
+        "path": "journal/2026-12/51309296679-1-s011-DisneySea.jsonl.gz",
         "changes": 40,
-        "compressed_bytes": 1906,
-        "sha256": "84bf2ab0c9a17e9b473febeab3748a071e75ebf74e56493b06779e23e6796346"
+        "compressed_bytes": 1884,
+        "sha256": "50b1c5e7d06c6f4a8749fbecb16bb517ab40d7d3cbc434b24a9d3ee20fec47ae"
       }
     },
     {
@@ -31,17 +31,17 @@
       "observation_status": "success",
       "received": 37,
       "inserted": 37,
-      "observed_at": "2026-12-23T11:16:18+00:00",
+      "observed_at": "2026-12-23T11:21:12+00:00",
       "open_positive": 24,
       "open_zero": 2,
       "closed": 11,
       "source_stale": 0,
-      "duration_seconds": 0.793,
+      "duration_seconds": 0.457,
       "journal": {
-        "path": "journal/2026-12/51309296679-1-s010-Disneyland.jsonl.gz",
+        "path": "journal/2026-12/51309296679-1-s011-Disneyland.jsonl.gz",
         "changes": 43,
-        "compressed_bytes": 2025,
-        "sha256": "9377ffe51e01bb6dc93f0fcde4712128ab3627d8c1abb9850be924e1c5f544dd"
+        "compressed_bytes": 2024,
+        "sha256": "fc96d42c509df6c33240809b786a29fa7fdee9c1caf39bcb4bf3cc5eb4470459"
       }
     }
   ]
