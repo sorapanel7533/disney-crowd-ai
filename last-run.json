@@ -1,10 +1,10 @@
 {
-  "sample": 18,
-  "started_at_utc": "2026-12-23T05:00:21.940428+00:00",
-  "finished_at_utc": "2026-12-23T05:07:41.399579+00:00",
-  "due_slot_utc": "2026-12-23T04:52:00+00:00",
+  "sample": 0,
+  "started_at_utc": "2026-12-23T07:09:11.755432+00:00",
+  "finished_at_utc": "2026-12-23T07:17:39.287003+00:00",
+  "due_slot_utc": "2026-12-23T07:07:00+00:00",
   "event": "schedule",
-  "github_run_id": "51236796774",
+  "github_run_id": "51272807670",
   "results": [
     {
       "park": "DisneySea",
@@ -12,22 +12,22 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-23T04:56:15+00:00",
-      "open_positive": 25,
+      "observed_at": "2026-12-23T07:06:23+00:00",
+      "open_positive": 28,
       "open_zero": 2,
-      "closed": 6,
+      "closed": 3,
       "source_stale": 0,
-      "evaluated_predictions": 40,
-      "shadow_evaluated": 405,
+      "evaluated_predictions": 0,
+      "shadow_evaluated": 0,
       "shadow_issued": 340,
-      "duration_seconds": 193.263,
+      "duration_seconds": 227.451,
       "journal": {
-        "path": "journal/2026-12/51236796774-1-s018-DisneySea.jsonl.gz",
-        "changes": 880,
-        "compressed_bytes": 46016,
-        "sha256": "53807f0b9b5e089a59b43bbfdfa999d4e7c0711ae311f041d7ec6adb2c6aa95c"
+        "path": "journal/2026-12/51272807670-1-s000-DisneySea.jsonl.gz",
+        "changes": 569,
+        "compressed_bytes": 28644,
+        "sha256": "881374dbd066e50587e04efb216aefdd333d72f59432d8c8d527338b8d96bca2"
       },
-      "context_part": "context-history/DisneySea/9dbcef4a31cd6c7c7063105c9a4ff474fd9cf306211438d8bb10bf26c66e7603.gz"
+      "context_part": "context-history/DisneySea/872ed60a79ce20a9a5cfbeddc527b29cdc4aa25347ffae341eca5cbbf38f750f.gz"
     },
     {
       "park": "Disneyland",
@@ -35,22 +35,22 @@
       "observation_status": "success",
       "received": 37,
       "inserted": 37,
-      "observed_at": "2026-12-23T05:01:12+00:00",
-      "open_positive": 33,
+      "observed_at": "2026-12-23T07:11:17+00:00",
+      "open_positive": 29,
       "open_zero": 2,
-      "closed": 2,
+      "closed": 6,
       "source_stale": 0,
-      "evaluated_predictions": 40,
-      "shadow_evaluated": 510,
+      "evaluated_predictions": 10,
+      "shadow_evaluated": 0,
       "shadow_issued": 350,
-      "duration_seconds": 240.449,
+      "duration_seconds": 274.291,
       "journal": {
-        "path": "journal/2026-12/51236796774-1-s018-Disneyland.jsonl.gz",
-        "changes": 977,
-        "compressed_bytes": 50359,
-        "sha256": "9a06485024fa12992dd185986cc1fa511e6a8556b3a3ad4025b162c33069991a"
+        "path": "journal/2026-12/51272807670-1-s000-Disneyland.jsonl.gz",
+        "changes": 485,
+        "compressed_bytes": 24284,
+        "sha256": "eb8cf20fc886c638e6c2b27bb8a1f6bc1387be645737244dba2ac3421c5a2fa1"
       },
-      "context_part": "context-history/Disneyland/845de63ff6e02e686d8adcc5f7daea474e4226b8f6bd7d82a731c392467bfd59.gz"
+      "context_part": "context-history/Disneyland/2545bae66429e6e57acb989e0d9943720eae6e551e6278abeaec9587ff61da0a.gz"
     }
   ]
 }
