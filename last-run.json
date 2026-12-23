@@ -1,10 +1,10 @@
 {
-  "sample": 19,
-  "started_at_utc": "2026-12-23T02:08:05.983866+00:00",
-  "finished_at_utc": "2026-12-23T02:08:07.439820+00:00",
-  "due_slot_utc": "2026-12-23T02:07:00+00:00",
+  "sample": 0,
+  "started_at_utc": "2026-12-23T03:22:05.703602+00:00",
+  "finished_at_utc": "2026-12-23T03:22:11.432125+00:00",
+  "due_slot_utc": "2026-12-23T03:22:00+00:00",
   "event": "schedule",
-  "github_run_id": "51207625407",
+  "github_run_id": "51236796774",
   "results": [
     {
       "park": "DisneySea",
@@ -12,23 +12,37 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-23T02:06:12+00:00",
-      "open_positive": 25,
+      "observed_at": "2026-12-23T03:21:20+00:00",
+      "open_positive": 29,
       "open_zero": 2,
-      "closed": 6,
+      "closed": 2,
       "source_stale": 0,
-      "duration_seconds": 0.372,
+      "duration_seconds": 0.804,
       "journal": {
-        "path": "journal/2026-12/51207625407-1-s019-DisneySea.jsonl.gz",
-        "changes": 46,
-        "compressed_bytes": 1974,
-        "sha256": "d020d9f8767cadbd559d0423d14a95a72ed875111fbe229fc9aa6602d0789d56"
+        "path": "journal/2026-12/51236796774-1-s000-DisneySea.jsonl.gz",
+        "changes": 47,
+        "compressed_bytes": 1996,
+        "sha256": "a51cf4cf65e52780a20cc9cd92d6717719d709e6fb1ca0567e9ab5e45c6ab1ba"
       }
     },
     {
       "park": "Disneyland",
-      "status": "skipped",
-      "reason": "outside cadence or recently captured"
+      "status": "success",
+      "observation_status": "success",
+      "received": 37,
+      "inserted": 37,
+      "observed_at": "2026-12-23T03:21:07+00:00",
+      "open_positive": 32,
+      "open_zero": 2,
+      "closed": 3,
+      "source_stale": 0,
+      "duration_seconds": 0.58,
+      "journal": {
+        "path": "journal/2026-12/51236796774-1-s000-Disneyland.jsonl.gz",
+        "changes": 55,
+        "compressed_bytes": 2129,
+        "sha256": "30bdbd6e3f0b08b4323f8f26277b0c9f3b3539f37b1871202edf7bcd2c2c2b93"
+      }
     }
   ]
 }
