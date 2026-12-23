@@ -1,8 +1,8 @@
 {
-  "sample": 18,
-  "started_at_utc": "2026-12-23T02:01:08.511758+00:00",
-  "finished_at_utc": "2026-12-23T02:07:46.066637+00:00",
-  "due_slot_utc": "2026-12-23T01:52:00+00:00",
+  "sample": 19,
+  "started_at_utc": "2026-12-23T02:08:05.983866+00:00",
+  "finished_at_utc": "2026-12-23T02:08:07.439820+00:00",
+  "due_slot_utc": "2026-12-23T02:07:00+00:00",
   "event": "schedule",
   "github_run_id": "51207625407",
   "results": [
@@ -12,45 +12,23 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-23T01:56:20+00:00",
-      "open_positive": 24,
+      "observed_at": "2026-12-23T02:06:12+00:00",
+      "open_positive": 25,
       "open_zero": 2,
-      "closed": 7,
+      "closed": 6,
       "source_stale": 0,
-      "evaluated_predictions": 40,
-      "shadow_evaluated": 130,
-      "shadow_issued": 340,
-      "duration_seconds": 179.019,
+      "duration_seconds": 0.372,
       "journal": {
-        "path": "journal/2026-12/51207625407-1-s018-DisneySea.jsonl.gz",
-        "changes": 773,
-        "compressed_bytes": 38174,
-        "sha256": "c0f58b22ad999cafc8a070ab67d5b9721371a1f43cd9f3dc53187f3b9a3f9ded"
-      },
-      "context_part": "context-history/DisneySea/ef1bcc03f9960b4e4ed1cadfab4b8ca2b5292abae40bb9a6645cb5284d32d58f.gz"
+        "path": "journal/2026-12/51207625407-1-s019-DisneySea.jsonl.gz",
+        "changes": 46,
+        "compressed_bytes": 1974,
+        "sha256": "d020d9f8767cadbd559d0423d14a95a72ed875111fbe229fc9aa6602d0789d56"
+      }
     },
     {
       "park": "Disneyland",
-      "status": "success",
-      "observation_status": "success",
-      "received": 37,
-      "inserted": 37,
-      "observed_at": "2026-12-23T02:01:28+00:00",
-      "open_positive": 33,
-      "open_zero": 2,
-      "closed": 2,
-      "source_stale": 0,
-      "evaluated_predictions": 40,
-      "shadow_evaluated": 170,
-      "shadow_issued": 350,
-      "duration_seconds": 214.407,
-      "journal": {
-        "path": "journal/2026-12/51207625407-1-s018-Disneyland.jsonl.gz",
-        "changes": 835,
-        "compressed_bytes": 40847,
-        "sha256": "b05c93023bd71ea23f29ca34b99eabfa5a81ba9ef523e7e2d19dcd1a09ea81fd"
-      },
-      "context_part": "context-history/Disneyland/c47a18cce7691aadb8e8def7c4f45d41ec736727392f06b188b551ec007abfe3.gz"
+      "status": "skipped",
+      "reason": "outside cadence or recently captured"
     }
   ]
 }
