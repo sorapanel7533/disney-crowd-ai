@@ -1,8 +1,8 @@
 {
-  "sample": 16,
-  "started_at_utc": "2026-12-27T02:16:54.769398+00:00",
-  "finished_at_utc": "2026-12-27T02:16:59.536193+00:00",
-  "due_slot_utc": "2026-12-27T02:07:00+00:00",
+  "sample": 17,
+  "started_at_utc": "2026-12-27T02:22:09.769623+00:00",
+  "finished_at_utc": "2026-12-27T02:22:14.460243+00:00",
+  "due_slot_utc": "2026-12-27T02:22:00+00:00",
   "event": "schedule",
   "github_run_id": "52032513016",
   "results": [
@@ -12,17 +12,17 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-27T02:11:13+00:00",
-      "open_positive": 25,
+      "observed_at": "2026-12-27T02:21:10+00:00",
+      "open_positive": 24,
       "open_zero": 2,
-      "closed": 6,
+      "closed": 7,
       "source_stale": 0,
-      "duration_seconds": 0.463,
+      "duration_seconds": 0.491,
       "journal": {
-        "path": "journal/2026-12/52032513016-1-s016-DisneySea.jsonl.gz",
-        "changes": 45,
-        "compressed_bytes": 1957,
-        "sha256": "abe995475a8157115e536f401414a9aafd9f929dc56385c1c20c8f2b1d1c22e6"
+        "path": "journal/2026-12/52032513016-1-s017-DisneySea.jsonl.gz",
+        "changes": 46,
+        "compressed_bytes": 1953,
+        "sha256": "4e3da033c72eea94299605df7187c6ca61e595707e9d3c9433ae789d297c63c0"
       }
     },
     {
@@ -30,18 +30,18 @@
       "status": "success",
       "observation_status": "success",
       "received": 37,
-      "inserted": 0,
-      "observed_at": "2026-12-27T02:11:07+00:00",
+      "inserted": 37,
+      "observed_at": "2026-12-27T02:21:05+00:00",
       "open_positive": 33,
       "open_zero": 2,
       "closed": 2,
       "source_stale": 0,
-      "duration_seconds": 0.52,
+      "duration_seconds": 0.418,
       "journal": {
-        "path": "journal/2026-12/52032513016-1-s016-Disneyland.jsonl.gz",
-        "changes": 2,
-        "compressed_bytes": 455,
-        "sha256": "856ce180ec18e78556728268652a028e95c92e4243cc95081236d0d66a6af416"
+        "path": "journal/2026-12/52032513016-1-s017-Disneyland.jsonl.gz",
+        "changes": 53,
+        "compressed_bytes": 2094,
+        "sha256": "e7df590a48b8ab9ed52b5ce61519f7115a0ccf78ddc0d17dd6fa1615202451a7"
       }
     }
   ]
