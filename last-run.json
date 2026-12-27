@@ -1,8 +1,8 @@
 {
-  "sample": 17,
-  "started_at_utc": "2026-12-27T08:35:49.523938+00:00",
-  "finished_at_utc": "2026-12-27T08:35:53.162855+00:00",
-  "due_slot_utc": "2026-12-27T08:22:00+00:00",
+  "sample": 18,
+  "started_at_utc": "2026-12-27T08:41:04.524128+00:00",
+  "finished_at_utc": "2026-12-27T08:41:08.126052+00:00",
+  "due_slot_utc": "2026-12-27T08:37:00+00:00",
   "event": "schedule",
   "github_run_id": "52072619247",
   "results": [
@@ -12,17 +12,17 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-27T08:31:30+00:00",
-      "open_positive": 26,
+      "observed_at": "2026-12-27T08:36:12+00:00",
+      "open_positive": 25,
       "open_zero": 2,
-      "closed": 5,
+      "closed": 6,
       "source_stale": 0,
-      "duration_seconds": 0.602,
+      "duration_seconds": 0.632,
       "journal": {
-        "path": "journal/2026-12/52072619247-1-s017-DisneySea.jsonl.gz",
+        "path": "journal/2026-12/52072619247-1-s018-DisneySea.jsonl.gz",
         "changes": 44,
-        "compressed_bytes": 2014,
-        "sha256": "f6a15213b4a4db794bb9deda7e95d441eef738b25e5ba686e8b87bfe04f25c70"
+        "compressed_bytes": 2016,
+        "sha256": "0e251fad3b545d718f4288c4346749255dc9fd73b4177424ec30d24a422f7072"
       }
     },
     {
@@ -31,17 +31,17 @@
       "observation_status": "success",
       "received": 37,
       "inserted": 37,
-      "observed_at": "2026-12-27T08:31:16+00:00",
+      "observed_at": "2026-12-27T08:36:11+00:00",
       "open_positive": 29,
       "open_zero": 3,
       "closed": 5,
       "source_stale": 0,
-      "duration_seconds": 0.592,
+      "duration_seconds": 0.551,
       "journal": {
-        "path": "journal/2026-12/52072619247-1-s017-Disneyland.jsonl.gz",
+        "path": "journal/2026-12/52072619247-1-s018-Disneyland.jsonl.gz",
         "changes": 49,
         "compressed_bytes": 2118,
-        "sha256": "6162f7c851175d23d754052f9810e15f85887132cdcee587e2655f210d2473a9"
+        "sha256": "ac89faf013448426e4df7d9c108286d0f85d4677012cbda5dfabed9df10ba71b"
       }
     }
   ]
