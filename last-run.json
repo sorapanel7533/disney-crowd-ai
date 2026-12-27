@@ -1,8 +1,8 @@
 {
-  "sample": 12,
-  "started_at_utc": "2026-12-27T01:50:24.764966+00:00",
-  "finished_at_utc": "2026-12-27T01:50:29.583425+00:00",
-  "due_slot_utc": "2026-12-27T01:37:00+00:00",
+  "sample": 13,
+  "started_at_utc": "2026-12-27T01:55:39.765188+00:00",
+  "finished_at_utc": "2026-12-27T01:55:44.462882+00:00",
+  "due_slot_utc": "2026-12-27T01:52:00+00:00",
   "event": "schedule",
   "github_run_id": "52032513016",
   "results": [
@@ -12,17 +12,17 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-27T01:46:14+00:00",
-      "open_positive": 23,
+      "observed_at": "2026-12-27T01:51:11+00:00",
+      "open_positive": 24,
       "open_zero": 2,
-      "closed": 8,
+      "closed": 7,
       "source_stale": 0,
-      "duration_seconds": 0.499,
+      "duration_seconds": 0.479,
       "journal": {
-        "path": "journal/2026-12/52032513016-1-s012-DisneySea.jsonl.gz",
-        "changes": 44,
-        "compressed_bytes": 1935,
-        "sha256": "585c5f610b8abdf92a3fd8093b7116e8476be64b699a604e78498ecf009da792"
+        "path": "journal/2026-12/52032513016-1-s013-DisneySea.jsonl.gz",
+        "changes": 45,
+        "compressed_bytes": 1947,
+        "sha256": "6309079c6725bb9b1c8063ba06cb06c21920acf3f1a6ea2d196180c5b79b6dca"
       }
     },
     {
@@ -31,17 +31,17 @@
       "observation_status": "success",
       "received": 37,
       "inserted": 37,
-      "observed_at": "2026-12-27T01:46:05+00:00",
+      "observed_at": "2026-12-27T01:51:11+00:00",
       "open_positive": 33,
       "open_zero": 2,
       "closed": 2,
       "source_stale": 0,
-      "duration_seconds": 0.477,
+      "duration_seconds": 0.454,
       "journal": {
-        "path": "journal/2026-12/52032513016-1-s012-Disneyland.jsonl.gz",
+        "path": "journal/2026-12/52032513016-1-s013-Disneyland.jsonl.gz",
         "changes": 51,
-        "compressed_bytes": 2082,
-        "sha256": "90a8d2829b964c5e74f5c8d863eb5a6acb0e5d9ff62f8de765f1275715b4cc27"
+        "compressed_bytes": 2087,
+        "sha256": "293fdaaac930b59136a1c98dd14e327c99babbd14780528588055e99d336c4c8"
       }
     }
   ]
