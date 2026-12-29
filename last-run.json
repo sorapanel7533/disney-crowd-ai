@@ -1,8 +1,8 @@
 {
-  "sample": 7,
-  "started_at_utc": "2026-12-29T08:50:31.597731+00:00",
-  "finished_at_utc": "2026-12-29T08:50:35.425458+00:00",
-  "due_slot_utc": "2026-12-29T08:37:00+00:00",
+  "sample": 8,
+  "started_at_utc": "2026-12-29T08:55:46.597960+00:00",
+  "finished_at_utc": "2026-12-29T08:55:50.415358+00:00",
+  "due_slot_utc": "2026-12-29T08:52:00+00:00",
   "event": "schedule",
   "github_run_id": "52479265479",
   "results": [
@@ -12,17 +12,17 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-29T08:46:17+00:00",
-      "open_positive": 23,
+      "observed_at": "2026-12-29T08:51:24+00:00",
+      "open_positive": 22,
       "open_zero": 3,
-      "closed": 7,
+      "closed": 8,
       "source_stale": 0,
-      "duration_seconds": 0.622,
+      "duration_seconds": 0.59,
       "journal": {
-        "path": "journal/2026-12/52479265479-1-s007-DisneySea.jsonl.gz",
+        "path": "journal/2026-12/52479265479-1-s008-DisneySea.jsonl.gz",
         "changes": 44,
-        "compressed_bytes": 2001,
-        "sha256": "6f8fb8c0bdbc127de3a374c1a1bde8f78fa44dcbb23a76ddf6ef9a1aa28b21ad"
+        "compressed_bytes": 2007,
+        "sha256": "e7f8c1f96a4ca9a5f994dd158085abc1cb5a346c2b6fce6c4bc2db67583e0945"
       }
     },
     {
@@ -31,17 +31,17 @@
       "observation_status": "success",
       "received": 37,
       "inserted": 37,
-      "observed_at": "2026-12-29T08:46:17+00:00",
+      "observed_at": "2026-12-29T08:51:11+00:00",
       "open_positive": 30,
       "open_zero": 2,
       "closed": 5,
       "source_stale": 0,
-      "duration_seconds": 0.527,
+      "duration_seconds": 0.539,
       "journal": {
-        "path": "journal/2026-12/52479265479-1-s007-Disneyland.jsonl.gz",
+        "path": "journal/2026-12/52479265479-1-s008-Disneyland.jsonl.gz",
         "changes": 49,
-        "compressed_bytes": 2122,
-        "sha256": "fbdba7d683a9d9e2273b5322d589fff04b885780c9d686d7f4d0b97ae79ab899"
+        "compressed_bytes": 2124,
+        "sha256": "6d5f540c7af3ca99cccc2746c7cf8d04ffeb0c7803b6bb222ac94bc1498b4159"
       }
     }
   ]
