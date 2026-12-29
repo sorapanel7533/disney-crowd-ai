@@ -1,7 +1,7 @@
 {
-  "sample": 0,
-  "started_at_utc": "2026-12-29T04:40:33.908369+00:00",
-  "finished_at_utc": "2026-12-29T04:40:39.685846+00:00",
+  "sample": 1,
+  "started_at_utc": "2026-12-29T04:45:48.908556+00:00",
+  "finished_at_utc": "2026-12-29T04:45:53.800237+00:00",
   "due_slot_utc": "2026-12-29T04:37:00+00:00",
   "event": "schedule",
   "github_run_id": "52450381969",
@@ -12,17 +12,17 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-29T04:36:19+00:00",
+      "observed_at": "2026-12-29T04:41:15+00:00",
       "open_positive": 25,
-      "open_zero": 2,
-      "closed": 6,
+      "open_zero": 3,
+      "closed": 5,
       "source_stale": 0,
-      "duration_seconds": 0.845,
+      "duration_seconds": 0.796,
       "journal": {
-        "path": "journal/2026-12/52450381969-1-s000-DisneySea.jsonl.gz",
+        "path": "journal/2026-12/52450381969-1-s001-DisneySea.jsonl.gz",
         "changes": 48,
-        "compressed_bytes": 1996,
-        "sha256": "27b6ca0e0bfe20f3ad1bfea6a82c1dc45bddefc74f74a632ae01f0128ce7ac03"
+        "compressed_bytes": 1998,
+        "sha256": "d2487bd9eca949048341fd95f7f64d7abade186a9b343aaf37e9d4b36c3e3980"
       }
     },
     {
@@ -31,17 +31,17 @@
       "observation_status": "success",
       "received": 37,
       "inserted": 37,
-      "observed_at": "2026-12-29T04:36:11+00:00",
-      "open_positive": 33,
+      "observed_at": "2026-12-29T04:41:06+00:00",
+      "open_positive": 32,
       "open_zero": 2,
-      "closed": 2,
+      "closed": 3,
       "source_stale": 0,
-      "duration_seconds": 0.901,
+      "duration_seconds": 0.649,
       "journal": {
-        "path": "journal/2026-12/52450381969-1-s000-Disneyland.jsonl.gz",
+        "path": "journal/2026-12/52450381969-1-s001-Disneyland.jsonl.gz",
         "changes": 56,
-        "compressed_bytes": 2201,
-        "sha256": "1b624ef3ae0ce01a346fc21136dd44ad3fdabc2d0c818bb8d1651466877f644e"
+        "compressed_bytes": 2193,
+        "sha256": "950a794ec671f97a773f3a3e45042c39f0e9dfd8a8bd7d0d4071ad5074877832"
       }
     }
   ]
