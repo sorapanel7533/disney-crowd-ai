@@ -1,7 +1,7 @@
 {
-  "sample": 1,
-  "started_at_utc": "2026-12-29T04:45:48.908556+00:00",
-  "finished_at_utc": "2026-12-29T04:45:53.800237+00:00",
+  "sample": 2,
+  "started_at_utc": "2026-12-29T04:51:03.908804+00:00",
+  "finished_at_utc": "2026-12-29T04:51:08.704080+00:00",
   "due_slot_utc": "2026-12-29T04:37:00+00:00",
   "event": "schedule",
   "github_run_id": "52450381969",
@@ -12,17 +12,17 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2026-12-29T04:41:15+00:00",
+      "observed_at": "2026-12-29T04:46:10+00:00",
       "open_positive": 25,
       "open_zero": 3,
       "closed": 5,
       "source_stale": 0,
-      "duration_seconds": 0.796,
+      "duration_seconds": 0.667,
       "journal": {
-        "path": "journal/2026-12/52450381969-1-s001-DisneySea.jsonl.gz",
+        "path": "journal/2026-12/52450381969-1-s002-DisneySea.jsonl.gz",
         "changes": 48,
-        "compressed_bytes": 1998,
-        "sha256": "d2487bd9eca949048341fd95f7f64d7abade186a9b343aaf37e9d4b36c3e3980"
+        "compressed_bytes": 2011,
+        "sha256": "41756e6e906787a970a63ad72a0b6c93f4b8462f4f0cd7474e524b2d0e75eca2"
       }
     },
     {
@@ -31,17 +31,17 @@
       "observation_status": "success",
       "received": 37,
       "inserted": 37,
-      "observed_at": "2026-12-29T04:41:06+00:00",
+      "observed_at": "2026-12-29T04:46:10+00:00",
       "open_positive": 32,
       "open_zero": 2,
       "closed": 3,
       "source_stale": 0,
-      "duration_seconds": 0.649,
+      "duration_seconds": 0.641,
       "journal": {
-        "path": "journal/2026-12/52450381969-1-s001-Disneyland.jsonl.gz",
-        "changes": 56,
-        "compressed_bytes": 2193,
-        "sha256": "950a794ec671f97a773f3a3e45042c39f0e9dfd8a8bd7d0d4071ad5074877832"
+        "path": "journal/2026-12/52450381969-1-s002-Disneyland.jsonl.gz",
+        "changes": 55,
+        "compressed_bytes": 2187,
+        "sha256": "edb557d5ba8ed0da6081cb1e1d52ba4bae558b57557c25f9f19512a1491d3770"
       }
     }
   ]
