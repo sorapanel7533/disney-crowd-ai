@@ -1,7 +1,7 @@
 {
-  "run_id": "weekly:2026-W53:20261228T013129353926",
+  "run_id": "weekly:2026-W53:20261229T034857411222",
   "status": "failed",
-  "finished_at_utc": "2026-12-28T01:31:59.519730+00:00",
+  "finished_at_utc": "2026-12-29T03:49:27.479204+00:00",
   "reason": "official_source_timeout: /robots.txt",
   "source": {
     "user_agent": "DisneyCrowdAI/3.1",
@@ -11,17 +11,17 @@
     "request_log": [
       {
         "path": "/robots.txt",
-        "started_at_utc": "2026-12-28T01:31:29.354347+00:00",
+        "started_at_utc": "2026-12-29T03:48:57.411575+00:00",
         "error": "timeout",
-        "finished_at_utc": "2026-12-28T01:31:44.469685+00:00",
-        "seconds": 15.115
+        "finished_at_utc": "2026-12-29T03:49:12.449985+00:00",
+        "seconds": 15.038
       },
       {
         "path": "/robots.txt",
-        "started_at_utc": "2026-12-28T01:31:44.469823+00:00",
+        "started_at_utc": "2026-12-29T03:49:12.450135+00:00",
         "error": "timeout",
-        "finished_at_utc": "2026-12-28T01:31:59.519667+00:00",
-        "seconds": 15.05
+        "finished_at_utc": "2026-12-29T03:49:27.479134+00:00",
+        "seconds": 15.029
       }
     ]
   },
@@ -29,9 +29,9 @@
   "source_requests_this_attempt": 2,
   "execution_environment": "github_actions",
   "journal": {
-    "path": "journal/2026-12/alcohol-52201046339-1-Alcohol.jsonl.gz",
+    "path": "journal/2026-12/alcohol-52443307798-1-Alcohol.jsonl.gz",
     "changes": 1,
-    "compressed_bytes": 501,
-    "sha256": "148acce219d9f679ba10a9d461394c5178123d5bdbf6962d0254861f0b93a125"
+    "compressed_bytes": 503,
+    "sha256": "55075b710c463141719cf8ae205586ce4405d45b0a2e053ed301b55aff86df75"
   }
 }
