@@ -1,7 +1,7 @@
 {
-  "sample": 0,
-  "started_at_utc": "2027-01-01T11:54:19.045617+00:00",
-  "finished_at_utc": "2027-01-01T11:54:26.026062+00:00",
+  "sample": 1,
+  "started_at_utc": "2027-01-01T11:59:34.045809+00:00",
+  "finished_at_utc": "2027-01-01T11:59:39.671278+00:00",
   "due_slot_utc": "2027-01-01T11:52:00+00:00",
   "event": "schedule",
   "github_run_id": "53134727457",
@@ -12,17 +12,17 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2027-01-01T11:51:19+00:00",
-      "open_positive": 17,
-      "open_zero": 9,
+      "observed_at": "2027-01-01T11:56:22+00:00",
+      "open_positive": 16,
+      "open_zero": 10,
       "closed": 7,
       "source_stale": 0,
-      "duration_seconds": 0.712,
+      "duration_seconds": 0.693,
       "journal": {
-        "path": "journal/2027-01/53134727457-1-s000-DisneySea.jsonl.gz",
+        "path": "journal/2027-01/53134727457-1-s001-DisneySea.jsonl.gz",
         "changes": 35,
-        "compressed_bytes": 1563,
-        "sha256": "f751421e85a3d6f0727fc458d7b47506ecea0562ffce727a69daeb902c27a167"
+        "compressed_bytes": 1564,
+        "sha256": "6d346cc209f92ca3924076832ff36fc96cb7cfd080a3dc94a24a453d8a4940e2"
       }
     },
     {
@@ -31,17 +31,17 @@
       "observation_status": "success",
       "received": 37,
       "inserted": 37,
-      "observed_at": "2027-01-01T11:51:19+00:00",
-      "open_positive": 21,
-      "open_zero": 5,
-      "closed": 11,
+      "observed_at": "2027-01-01T11:56:16+00:00",
+      "open_positive": 16,
+      "open_zero": 6,
+      "closed": 15,
       "source_stale": 0,
-      "duration_seconds": 0.982,
+      "duration_seconds": 0.59,
       "journal": {
-        "path": "journal/2027-01/53134727457-1-s000-Disneyland.jsonl.gz",
+        "path": "journal/2027-01/53134727457-1-s001-Disneyland.jsonl.gz",
         "changes": 39,
-        "compressed_bytes": 1650,
-        "sha256": "0c9783c8f27477213cd59fff9869b593a3ffc1675802b285cd40df6c6f2c9042"
+        "compressed_bytes": 1636,
+        "sha256": "cfd76391018a02da110b7a727f2bd19b2220ef6ff14ffdb30dc798e4fece7d0d"
       }
     }
   ]
