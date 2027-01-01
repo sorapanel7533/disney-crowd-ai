@@ -1,8 +1,8 @@
 {
-  "sample": 8,
-  "started_at_utc": "2027-01-01T04:34:12.630834+00:00",
-  "finished_at_utc": "2027-01-01T04:34:16.590543+00:00",
-  "due_slot_utc": "2027-01-01T04:22:00+00:00",
+  "sample": 9,
+  "started_at_utc": "2027-01-01T04:39:27.631039+00:00",
+  "finished_at_utc": "2027-01-01T04:39:31.409460+00:00",
+  "due_slot_utc": "2027-01-01T04:37:00+00:00",
   "event": "schedule",
   "github_run_id": "53084548625",
   "results": [
@@ -12,17 +12,17 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2027-01-01T04:31:20+00:00",
-      "open_positive": 24,
+      "observed_at": "2027-01-01T04:36:17+00:00",
+      "open_positive": 25,
       "open_zero": 3,
-      "closed": 6,
+      "closed": 5,
       "source_stale": 0,
-      "duration_seconds": 0.546,
+      "duration_seconds": 0.504,
       "journal": {
-        "path": "journal/2027-01/53084548625-1-s008-DisneySea.jsonl.gz",
+        "path": "journal/2027-01/53084548625-1-s009-DisneySea.jsonl.gz",
         "changes": 35,
         "compressed_bytes": 1606,
-        "sha256": "4148545c674470f6a23a193c3f1c971a7c4737ebf4585194a2916684ed850574"
+        "sha256": "a7b4c54d15efcbefadfe37df04fda584bf86134efb47c27796d4be4995039b59"
       }
     },
     {
@@ -31,17 +31,17 @@
       "observation_status": "success",
       "received": 37,
       "inserted": 37,
-      "observed_at": "2027-01-01T04:31:13+00:00",
+      "observed_at": "2027-01-01T04:36:10+00:00",
       "open_positive": 31,
       "open_zero": 2,
       "closed": 4,
       "source_stale": 0,
-      "duration_seconds": 0.509,
+      "duration_seconds": 0.484,
       "journal": {
-        "path": "journal/2027-01/53084548625-1-s008-Disneyland.jsonl.gz",
+        "path": "journal/2027-01/53084548625-1-s009-Disneyland.jsonl.gz",
         "changes": 39,
         "compressed_bytes": 1678,
-        "sha256": "8455dad5ba35fadf9f0b06c2e5d95c5f44e9f19d8b95e8702ed29833794d2aeb"
+        "sha256": "cb4018d61defd7f19f3939646d5db8aeeacd10a9b06253580a8855d0106a8eff"
       }
     }
   ]
