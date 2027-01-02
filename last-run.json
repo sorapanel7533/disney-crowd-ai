@@ -1,7 +1,7 @@
 {
-  "sample": 2,
-  "started_at_utc": "2027-01-02T03:37:00.712170+00:00",
-  "finished_at_utc": "2027-01-02T03:37:06.100794+00:00",
+  "sample": 3,
+  "started_at_utc": "2027-01-02T03:42:15.712398+00:00",
+  "finished_at_utc": "2027-01-02T03:42:20.925117+00:00",
   "due_slot_utc": "2027-01-02T03:37:00+00:00",
   "event": "schedule",
   "github_run_id": "53241367132",
@@ -12,17 +12,17 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2027-01-02T03:36:12+00:00",
-      "open_positive": 30,
+      "observed_at": "2027-01-02T03:41:17+00:00",
+      "open_positive": 29,
       "open_zero": 2,
-      "closed": 1,
+      "closed": 2,
       "source_stale": 0,
-      "duration_seconds": 0.853,
+      "duration_seconds": 0.675,
       "journal": {
-        "path": "journal/2027-01/53241367132-1-s002-DisneySea.jsonl.gz",
+        "path": "journal/2027-01/53241367132-1-s003-DisneySea.jsonl.gz",
         "changes": 35,
-        "compressed_bytes": 1613,
-        "sha256": "4855f4e1a17848db21a0e81fd8f23e7ddd3b053b5956898500ca09fda79e315c"
+        "compressed_bytes": 1611,
+        "sha256": "52d4556f35ff25e6f1cd45a8f134f986be4f0a753627620aafd5438f8e96ef06"
       }
     },
     {
@@ -31,17 +31,17 @@
       "observation_status": "success",
       "received": 37,
       "inserted": 37,
-      "observed_at": "2027-01-02T03:36:08+00:00",
+      "observed_at": "2027-01-02T03:41:10+00:00",
       "open_positive": 33,
       "open_zero": 2,
       "closed": 2,
       "source_stale": 0,
-      "duration_seconds": 0.756,
+      "duration_seconds": 0.668,
       "journal": {
-        "path": "journal/2027-01/53241367132-1-s002-Disneyland.jsonl.gz",
+        "path": "journal/2027-01/53241367132-1-s003-Disneyland.jsonl.gz",
         "changes": 39,
-        "compressed_bytes": 1678,
-        "sha256": "c75949920c7811414301595e25c3a8c0fc3ba2fef828e6f8b626d4dde4a337d4"
+        "compressed_bytes": 1667,
+        "sha256": "fe10817c0586b2fa4d38da41046e56d3a97ae1a1d8ee377394175ef2576da422"
       }
     }
   ]
