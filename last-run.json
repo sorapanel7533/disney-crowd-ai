@@ -1,7 +1,7 @@
 {
-  "sample": 5,
-  "started_at_utc": "2027-01-02T03:52:45.712835+00:00",
-  "finished_at_utc": "2027-01-02T03:52:50.839417+00:00",
+  "sample": 6,
+  "started_at_utc": "2027-01-02T03:58:00.713041+00:00",
+  "finished_at_utc": "2027-01-02T03:58:06.141314+00:00",
   "due_slot_utc": "2027-01-02T03:52:00+00:00",
   "event": "schedule",
   "github_run_id": "53241367132",
@@ -12,17 +12,17 @@
       "observation_status": "success",
       "received": 33,
       "inserted": 33,
-      "observed_at": "2027-01-02T03:51:17+00:00",
-      "open_positive": 29,
+      "observed_at": "2027-01-02T03:56:15+00:00",
+      "open_positive": 26,
       "open_zero": 2,
-      "closed": 2,
+      "closed": 5,
       "source_stale": 0,
-      "duration_seconds": 0.7,
+      "duration_seconds": 0.87,
       "journal": {
-        "path": "journal/2027-01/53241367132-1-s005-DisneySea.jsonl.gz",
+        "path": "journal/2027-01/53241367132-1-s006-DisneySea.jsonl.gz",
         "changes": 35,
-        "compressed_bytes": 1603,
-        "sha256": "686515e29680779fc421b81e51eb167de988923c177dd921bbe162a30bca3328"
+        "compressed_bytes": 1599,
+        "sha256": "a83a79e94f1ec2fcad51e5d6ac6e4303b5284d788254a447b1cd85d180dd1286"
       }
     },
     {
@@ -31,17 +31,17 @@
       "observation_status": "success",
       "received": 37,
       "inserted": 37,
-      "observed_at": "2027-01-02T03:51:12+00:00",
+      "observed_at": "2027-01-02T03:56:08+00:00",
       "open_positive": 32,
       "open_zero": 2,
       "closed": 3,
       "source_stale": 0,
-      "duration_seconds": 0.618,
+      "duration_seconds": 0.668,
       "journal": {
-        "path": "journal/2027-01/53241367132-1-s005-Disneyland.jsonl.gz",
+        "path": "journal/2027-01/53241367132-1-s006-Disneyland.jsonl.gz",
         "changes": 39,
-        "compressed_bytes": 1667,
-        "sha256": "657a26830d7d073b45ea5de53045f532728759cf045024b6997ff41561a37a81"
+        "compressed_bytes": 1666,
+        "sha256": "b13ee90ce2ea7f451e4a2a9153db6969b3a5991c349e2da6ffb4f4c58ac1da11"
       }
     }
   ]
